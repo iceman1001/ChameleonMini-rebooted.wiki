@@ -1,0 +1,45 @@
+# Welcome to the <img src='http://up.picr.de/31266522iw.jpg' border='0' alt='Bild'/>Mini-rebooted wiki!
+<img src='http://up.picr.de/31266546xo.jpg' border='0' alt='Bild'/>
+
+***
+
+## How to set up a development environment?
+
+**following soon**
+
+***
+
+## How to compile the firmware?
+
+### OS: Linux
+
+Debian, Ubuntu, ...
+
+
+**Requirements:** 
+
+* avr-libc 
+* binutils-avr 
+* gcc-avr 
+* avrdude 
+* libusb-dev
+
+
+**Install packages:**
+
+`sudo apt-get install avr-libc binutils-avr gcc-avr avrdude libusb-dev`
+
+Go to your firmware folder where the makefile is located and run `make`.
+
+
+
+### OS: Windows
+**following soon**
+
+***
+
+## How to flash a new firmware on the Chameleon?
+
+**following soon**
+
+***
