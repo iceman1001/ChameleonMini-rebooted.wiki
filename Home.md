@@ -34,7 +34,14 @@ Go to your firmware folder where the makefile is located and run `make`.
 
 
 ### OS: Windows
-**following soon**
+
+**Requirements:**
+
+* AVR GNU Toolchain from Atmel or Atmel Studio 7
+* Cygwin
+* Add the bin path of Cygwin and AVR Toolchain to the PATH environment variable
+
+**more following soon**
 
 ***
 
