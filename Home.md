@@ -57,7 +57,7 @@ Go to your firmware folder where the makefile is located and run `make`.
 * diffutils
 * openssh
 
-If the setup is done --> start Cygwin and navigate to the firmware folder where th makefile is located and run `make`.
+If the setup is done --> start Cygwin and navigate to the firmware folder where the makefile is located and run `make`.
 
 
 ***
