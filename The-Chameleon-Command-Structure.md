@@ -1,4 +1,4 @@
-# The Chameleon Command Structure
+# Command Structure
 
 If the Chameleon is connected via USB it can be set up and controlled with a simple terminal or TeraTerm.
 
