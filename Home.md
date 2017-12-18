@@ -41,7 +41,24 @@ Go to your firmware folder where the makefile is located and run `make`.
 * Cygwin
 * Add the bin path of Cygwin and AVR Toolchain to the PATH environment variable
 
-**more following soon**
+**Recommended Cygwin-packages:**
+
+* make
+* gcc-core
+* gcc-g++
+* util-linux
+* binutils
+* rsync
+* python
+* python3
+* bash-completition
+* vim
+* vim-common
+* diffutils
+* openssh
+
+If the setup is done --> start Cygwin and navigate to the firmware folder where th makefile is located and run `make`.
+
 
 ***
 
