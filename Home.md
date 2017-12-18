@@ -28,6 +28,7 @@ Here change the value of AVRTARGETMCU to atxmega32a4u.
 C/C++ Build → Tool Chain Editor: AVR-GCC Toolchain
 
 Maybe you need to check out C/C++ General → Paths and Symbols too:
+
 __ _AVR_DEVICE_NAME_ __ = atxmega32a4u
 
 After all changes rebuild the index.
