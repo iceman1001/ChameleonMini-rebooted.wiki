@@ -8,7 +8,7 @@ The current firmware supports the following commands:
 
 * **VERSIONMY?**: Requests version information of the current firmware.
 * **CONFIGMY?**: Returns the configuration of the current slot.
-* **CONFIGMY=<NAME>**: Sets the configuration of the current slot to <NAME> (See Configurations).
+* **CONFIGMY=<<NAME>>**: Sets the configuration of the current slot to <NAME> (See Configurations).
 * **UIDMY?**: Returns the UID of a card in the current slot.
 * **UIDMY=<UID>**: Sets a new UID, passed in hexadecimal notation.
 * **READONLYMY?**: Returns the current state of the read-only mode.
