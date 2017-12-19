@@ -8,9 +8,9 @@ The current firmware supports the following commands:
 
 * **VERSIONMY?**: Requests version information of the current firmware.
 * **CONFIGMY?**: Returns the configuration of the current slot.
-* **CONFIGMY=<<NAME>>**: Sets the configuration of the current slot to <NAME> (See Configurations).
+* **CONFIGMY=&lt;NAME&gt;**: Sets the configuration of the current slot to &lt;NAME&gt; (See Configurations).
 * **UIDMY?**: Returns the UID of a card in the current slot.
-* **UIDMY=<UID>**: Sets a new UID, passed in hexadecimal notation.
+* **UIDMY=&lt;UID&gt;**: Sets a new UID, passed in hexadecimal notation.
 * **READONLYMY?**: Returns the current state of the read-only mode.
 * **READONLYMY=[0;1]**: Activates (1) or deactivates (0) the read-only mode (Any writing to the memory is silently ignored).
 * **UPLOADMY**: Waits for an XModem connection in order to upload a new virtualized card into the currently selected slot, with a size up to the current memory size.
@@ -20,9 +20,9 @@ The current firmware supports the following commands:
 * **MEMSIZEMY?**: Returns the memory size occupied by the current configuration in Byte.
 * **UIDSIZEMY?**: Returns the UID size of the currently selected card type in Byte.
 * **BUTTONMY?**: Returns the currently set action for pressing the right button shortly. DEFAULT: SWITCHCARD.
-* **BUTTONMY=<NAME>**: Sets the action for pressing the right button shortly.
+* **BUTTONMY=&lt;NAME&gt;**: Sets the action for pressing the right button shortly.
 * **SETTINGMY?**: Returns the currently activated slot.
-* **SETTINGMY=<NUMBER>**: Sets the active slot, where <NUMBER> is a number between 1 and 8 (see Settings).
+* **SETTINGMY=&lt;NUMBER&gt;**: Sets the active slot, where &lt;NUMBER&gt; is a number between 1 and 8 (see Settings).
 * **CLEARMY**: Clears the content of the current slot.
 * **HELPMY**: Returns a comma-separated list of all commands supported by the current firmware.
 * **RSSIMY?**: Returns the voltage measured at the antenna of the Chameleon, e.g., to detect the presence of an RF field or compare the field strength of different RFID readers.
