@@ -19,7 +19,7 @@ In device manager, you will see the following.
 
 
 Open up a command window where you have the folder with the three files.
-(protip win10,  just type cnd in the address bar in windows explorer and press enter will open a command window already in that folder you are watchin).
+(protip win10,  just type cmd in the address bar in windows explorer and press enter will open a command window already in that folder you are watching).
 
 run BOOT_LOADER_EXE.exe
 
