@@ -1,12 +1,8 @@
-
-***
-
 ### How to flash a new firmware on the Chameleon on a windows OS?
 
 **_This guide assume you already set up the two different drivers (LUFA and ATXMEGA) in your OS._**
 
-
-You will need three files in the same foled in order to flash your chameleon mini rebooted device. 
+You will need three files in the same folder in order to flash your chameleon mini rebooted device. 
 
 * BOOT_LOADER_EXE.exe
 * myfile.bin
@@ -15,6 +11,7 @@ You will need three files in the same foled in order to flash your chameleon min
 First get your device into bootloader mode.  Two ways, either use the GUI or you keep the **black button** pressed while plugging in the usb cable. 
 
 In device manager, you will see the following.
+
 ![device in boot loader mode](http://www.icedev.se/chameleon_mini_revE/mini_bootloaded.png)
 
 
@@ -26,17 +23,17 @@ run BOOT_LOADER_EXE.exe
 a successful flashing will look like this.
 
 `C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>BOOT_LOADER_EXE.exe
-old_driver_bootloader
-Erasing flash...  Success
-Checking memory from 0x0 to 0x6FFF...  Empty.
-0%                            100%  Programming 0x20 bytes...
-[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
-0%                            100%  Reading 0x400 bytes...
-0%                            100%  Programming 0x5B00 bytes...
-[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
-0%                            100%  Reading 0x7000 bytes...
-load_success!
-C:\Users\anon\Desktop\Chameleon_RevE_Rebooted Software\>`
+`old_driver_bootloader
+`Erasing flash...  Success
+`Checking memory from 0x0 to 0x6FFF...  Empty.
+`0%                            100%  Programming 0x20 bytes...
+`[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
+`0%                            100%  Reading 0x400 bytes...
+`0%                            100%  Programming 0x5B00 bytes...
+`[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
+`0%                            100%  Reading 0x7000 bytes...
+`load_success!
+`C:\Users\anon\Desktop\Chameleon_RevE_Rebooted Software\>`
 
 
 **more to follow...**
