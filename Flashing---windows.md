@@ -1,12 +1,16 @@
 ### How to flash a new firmware on the Chameleon on a windows OS?
 
+### Assumptions
 **_This guide assume you already set up the two different drivers (LUFA and ATXMEGA) in your OS._**
 
+### Preparations
 You will need three files in the same folder in order to flash your chameleon mini rebooted device. 
 
 * BOOT_LOADER_EXE.exe
 * myfile.bin
 * myfilee.bin
+
+### Process
 
 First get your device into bootloader mode.  Two ways, either use the GUI or you keep the **black button** pressed while plugging in the usb cable. 
 
@@ -20,22 +24,24 @@ Open up a command window where you have the folder with the three files.
 
 run BOOT_LOADER_EXE.exe
 
-a successful flashing will look like this.
+Successful flashing will look like this.
 
-`C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>BOOT_LOADER_EXE.exe
-`old_driver_bootloader
-`Erasing flash...  Success
-`Checking memory from 0x0 to 0x6FFF...  Empty.
-`0%                            100%  Programming 0x20 bytes...
-`[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
-`0%                            100%  Reading 0x400 bytes...
-`0%                            100%  Programming 0x5B00 bytes...
-`[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
-`0%                            100%  Reading 0x7000 bytes...
-`load_success!
-`C:\Users\anon\Desktop\Chameleon_RevE_Rebooted Software\>`
+> C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>BOOT_LOADER_EXE.exe
+> old_driver_bootloader
+> Erasing flash...  Success
+> Checking memory from 0x0 to 0x6FFF...  Empty.
+> 0%                            100%  Programming 0x20 bytes...
+> [>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
+> 0%                            100%  Reading 0x400 bytes...
+> 0%                            100%  Programming 0x5B00 bytes...
+> [>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
+> 0%                            100%  Reading 0x7000 bytes...
+> load_success!
+> C:\Users\anon\Desktop\Chameleon_RevE_Rebooted Software\>
 
 
-**more to follow...**
+Unsuccessful flash looks like this
 
-***
+> 
+
+
