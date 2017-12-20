@@ -84,12 +84,3 @@ Go to your firmware folder where the makefile is located and run `make`.
 * openssh
 
 If the setup is done --> start Cygwin and navigate to the firmware folder where the makefile is located and run `make`.
-
-
-***
-
-## How to flash a new firmware on the Chameleon?
-
-**following soon**
-
-***
