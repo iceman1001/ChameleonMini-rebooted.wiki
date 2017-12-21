@@ -38,11 +38,17 @@ Checking memory from 0x0 to 0x6FFF...  Empty.
 [>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
 0%                            100%  Reading 0x7000 bytes...
 load_success!
-C:\Users\anon\Desktop\Chameleon_RevE_Rebooted Software\>
+C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>
 ```
 
 Unsuccessful flash looks like this
 
-> 
+```
+C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>BOOT_LOADER_EXE.exe
+old_driver_bootloader
+dfu-old-driver: no device present.
+
+C:\Users\anon\Desktop\Chameleon RevE Rebooted\>
+```
 
 
