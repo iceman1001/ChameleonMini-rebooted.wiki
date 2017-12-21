@@ -9,6 +9,8 @@ You will need three files in the same folder in order to flash your chameleon mi
 * myfile.bin
 * myfilee.bin
 
+Note: In order to generate the myfile.bin and myfilee.bin files needed for BOOT_LOADER_EXE.exe from the Chameleon-Mini.hex and Chameleon-Mini.eep files accordingly, you can use the avr-objcopy.exe utility to convert the hex files to binary format and then the Createbin.exe utility to encode them. A batch script is also available to automate this process.
+
 ### Process
 
 First get your device into bootloader mode.  Two ways, either use the GUI or you keep the **black button** pressed while plugging in the usb cable. 
@@ -24,20 +26,20 @@ Open up a command window where you have the folder with the three files.
 run BOOT_LOADER_EXE.exe
 
 Successful flashing will look like this.
-
-> C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>BOOT_LOADER_EXE.exe
-> old_driver_bootloader
-> Erasing flash...  Success
-> Checking memory from 0x0 to 0x6FFF...  Empty.
-> 0%                            100%  Programming 0x20 bytes...
-> [>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
-> 0%                            100%  Reading 0x400 bytes...
-> 0%                            100%  Programming 0x5B00 bytes...
-> [>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
-> 0%                            100%  Reading 0x7000 bytes...
-> load_success!
-> C:\Users\anon\Desktop\Chameleon_RevE_Rebooted Software\>
-
+```
+C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>BOOT_LOADER_EXE.exe
+old_driver_bootloader
+Erasing flash...  Success
+Checking memory from 0x0 to 0x6FFF...  Empty.
+0%                            100%  Programming 0x20 bytes...
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
+0%                            100%  Reading 0x400 bytes...
+0%                            100%  Programming 0x5B00 bytes...
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
+0%                            100%  Reading 0x7000 bytes...
+load_success!
+C:\Users\anon\Desktop\Chameleon_RevE_Rebooted Software\>
+```
 
 Unsuccessful flash looks like this
 
