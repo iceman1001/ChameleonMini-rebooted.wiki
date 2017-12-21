@@ -1,12 +1,15 @@
-# Command Structure
+# Chameleon Serial Interface
 
 If the Chameleon is connected via USB it can be set up and controlled with a simple terminal or TeraTerm.
+
+For easier use of the command-line using a terminal software the local-echo functionality should be activated, to be able to see what is typed into the chameleon. When using TeraTerm, this can be achieved by selecting Setup -> Terminal and check "Local Echo".
 
 ## Chameleon Command Set
 
 The current firmware supports the following commands:
 
 * **VERSIONMY?**: Requests version information of the current firmware.
+* **CONFIGMY**: Returns a list of the available configurations.
 * **CONFIGMY?**: Returns the configuration of the current slot.
 * **CONFIGMY=&lt;NAME&gt;**: Sets the configuration of the current slot to &lt;NAME&gt; (See Configurations).
 * **UIDMY?**: Returns the UID of a card in the current slot.
@@ -19,6 +22,7 @@ The current firmware supports the following commands:
 * **UPGRADEMY**: Sets the Chameleon into firmware upgrade mode (DFU). This command can be used instead of holding the RBUTTON while power-on to trigger the bootloader.
 * **MEMSIZEMY?**: Returns the memory size occupied by the current configuration in Byte.
 * **UIDSIZEMY?**: Returns the UID size of the currently selected card type in Byte.
+* **BUTTONMY**: Returns a list of the available button actions.
 * **BUTTONMY?**: Returns the currently set action for pressing the right button shortly. DEFAULT: SWITCHCARD.
 * **BUTTONMY=&lt;NAME&gt;**: Sets the action for pressing the right button shortly.
 * **SETTINGMY?**: Returns the currently activated slot.
