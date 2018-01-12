@@ -95,6 +95,7 @@ If the setup is done --> start Cygwin and navigate to the firmware folder where 
 
 
 **Install packages:**
+
 `xcode-select --install`
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
