@@ -84,3 +84,21 @@ Go to your firmware folder where the makefile is located and run `make`.
 * openssh
 
 If the setup is done --> start Cygwin and navigate to the firmware folder where the makefile is located and run `make`.
+
+
+### OS: Mac OSX
+
+**Requirements:**
+* xcode
+* homebrew
+* avr-gcc
+
+
+**Install packages:**
+`xcode-select --install`
+
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+`brew tap osx-cross/avr`
+
+`brew install avr-gcc` 
