@@ -103,3 +103,6 @@ If the setup is done --> start Cygwin and navigate to the firmware folder where 
 `brew tap osx-cross/avr`
 
 `brew install avr-gcc` 
+
+not needed yet, but maybe in the future, for creating the bootloader:
+`brew install srecord`
