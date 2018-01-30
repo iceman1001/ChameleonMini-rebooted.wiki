@@ -11,6 +11,8 @@ You will need three files in the same folder in order to flash your chameleon mi
 
 Note: In order to generate the myfile.bin and myfilee.bin files needed for BOOT_LOADER_EXE.exe from the Chameleon-Mini.hex and Chameleon-Mini.eep files accordingly, you can use the avr-objcopy.exe utility to convert the hex files to binary format and then the Createbin.exe utility to encode them. A batch script is also available to automate this process.
 
+Also, *remember* to remove the battery before attempting to flash a firmware. Problems have been reported when the battery was on while flashing.
+
 ### Process
 
 First get your device into bootloader mode.  Two ways, either use the GUI or you keep the **black button** pressed while plugging in the usb cable. 
