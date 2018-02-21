@@ -56,10 +56,10 @@ Debian, Ubuntu, ...
 `sudo apt-get install avr-libc binutils-avr gcc-avr avrdude libusb-dev`
 
 Clone the latest version to your local system:
-git clone https://github.com/iceman1001/ChameleonMini-rebooted.git 
-cd ChameleonMini-rebooted
-cd Firmware/Chameleon-Mini 
-make 
+`git clone https://github.com/iceman1001/ChameleonMini-rebooted.git`
+`cd ChameleonMini-rebooted`
+`cd Firmware/Chameleon-Mini` 
+`make` 
 
 If everything compiles you will find two new files in the current directory:
 - Chameleon-Mini.eep
