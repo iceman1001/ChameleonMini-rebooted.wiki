@@ -55,7 +55,19 @@ Debian, Ubuntu, ...
 
 `sudo apt-get install avr-libc binutils-avr gcc-avr avrdude libusb-dev`
 
-Go to your firmware folder where the makefile is located and run `make`.
+Clone the latest version to your local system:
+git clone https://github.com/iceman1001/ChameleonMini-rebooted.git 
+cd ChameleonMini-rebooted
+cd Firmware/Chameleon-Mini 
+make 
+
+If everything compiles you will find two new files in the current directory:
+- Chameleon-Mini.eep
+- Chameleon-Mini.hex
+
+You need to upload these two files using either avr-dude or dfu-programmer.
+On some/most Linux systems there seems to be a problem when using USB3 ports. This can result in errors when trying to upload or not even finding the correct mcu type.
+A temporary solution might be to bring these two files over to a Windows pc and upload them using the bootloader.exe program of maybe even with the AVR Flip programmer. More on this later.
 
 
 
