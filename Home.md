@@ -1,4 +1,4 @@
-# Welcome to the <img src='http://up.picr.de/31266522iw.jpg' border='0' alt='Bild'/>Mini-rebooted wiki!
+# <img src='http://up.picr.de/31266522iw.jpg' border='0' alt='Bild'/>Mini RevE rebooted wiki
 <img src='http://up.picr.de/31266546xo.jpg' border='0' alt='Bild'/>
 
 ***
