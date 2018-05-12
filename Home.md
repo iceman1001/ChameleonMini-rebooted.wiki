@@ -122,3 +122,10 @@ If the setup is done --> start Cygwin and navigate to the firmware folder where 
 
 not needed yet, but maybe in the future, for creating the bootloader:
 `brew install srecord`
+
+## Usage after flashing the firmware
+
+There are several solid options for using the RevE device after configuring and flashing the firmware using the steps above. These include the following options for transferring the [terminal commands](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Terminal-Commands) to the device: 
+1. Use a stock serial terminal tty* interface (or `teraterm` on Windows) to communicate directly with the device over USB; 
+2. Use a [modified USB cable hookup](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Documentation#getting-started-connecting-the-device) and an Android phone with the [Chameleon Mini Live Debugger](https://github.com/maxieds/ChameleonMiniLiveDebugger) application available [here](https://github.com/maxieds/ChameleonMiniLiveDebugger/releases) or on [Google Play Store](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger) (or [non-free APK](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger.paid) to support development). This application is primarily designed for use with the related [RevG boards](https://github.com/emsec/ChameleonMini/wiki), but supports the core functionality of the RevE boards; 
+3. Use another GUI application to communicate with the device over serial USB. For example, see [here](https://github.com/iceman1001/ChameleonMini-rebootedGUI) and [this list](https://github.com/emsec/ChameleonMini/wiki/External-Contributions) for GUI applications with full or partial support for both the RevE and RevG devices. 
