@@ -1,6 +1,6 @@
 # Chameleon Serial Interface
 
-If the Chameleon is connected via USB it can be set up and controlled with a simple terminal or TeraTerm.
+If the Chameleon is connected via USB it can be set up and controlled with a simple terminal or TeraTerm. Alternately, see [userland applications](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Userland-applications) for other GUI-based methods of communicating with the device over serial USB.
 
 For easier use of the command-line using a terminal software the local-echo functionality should be activated, to be able to see what is typed into the chameleon. When using TeraTerm, this can be achieved by selecting Setup -> Terminal and check "Local Echo".
 
