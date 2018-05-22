@@ -16,6 +16,8 @@ ATTRS{product}=="Chameleon-Mini", SUBSYSTEMS=="usb", ATTRS{idVendor}=="03eb", AT
 # DFU mode (i.e., flashing the devices)
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="03eb", ATTRS{idProduct}=="2fde", GROUP="users", MODE="0666"
 ```
+You find the file with these [udev rules](https://github.com/iceman1001/ChameleonMini-rebooted/blob/master/Drivers/98-ChameleonMini.rules) here.
+
 Next, restart the UDEV service to make sure that these rules are getting parsed: 
 ```
 $ sudo service udev restart
