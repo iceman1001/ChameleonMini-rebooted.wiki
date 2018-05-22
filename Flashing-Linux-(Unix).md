@@ -49,6 +49,7 @@ At this point you should have a working DFU device that can be recognized by the
 $ lsusb            # locate your Chameleon device
 $ dfu-tool -v list # verify it's recognized as a DFU-programmable device
 ```
+### REV G
 Once the device is appropriately recognized by the software tools, we can proceed to flash the chip. In the RevG case, run the following commands (see [here](https://gist.github.com/dev-zzo/88bd6e78dc62e2ed32616c4889151f8a) for reference): 
 ```
 $ sudo dfup atxmega128a4u get bootloader-version
@@ -57,6 +58,7 @@ $ sudo dfup atxmega128a4u flash Chameleon-Mini.hex
 $ sudo dfup atxmega128a4u atxmega128a4u flash Chameleon-Mini.hex
 $ sudo dfup atxmega128a4u launch
 ```
+### REV E rebooted
 In the RevE case (slightly different chipset on the board), execute the following (*TODO: untested*): 
 ```
 $ sudo dfup atxmega32a4u get bootloader-version
