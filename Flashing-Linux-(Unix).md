@@ -63,6 +63,6 @@ $ sudo dfup atxmega32a4u get bootloader-version
 $ sudo dfup atxmega32a4u flash --eeprom Chameleon-Mini.eep
 $ sudo dfup atxmega32a4u flash Chameleon-Mini.hex
 $ sudo dfup atxmega32a4u atxmega128a4u flash Chameleon-Mini.hex
-$ sudo dfup atxmega32a4u launch
+$ sudo dfup atxmega32a4u reset
 ```
 The terminal output should indicate whether the flashing operation was a success or not. If so, congratulations on your new Chameleon firmware!
