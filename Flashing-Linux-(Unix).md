@@ -53,7 +53,7 @@ Once the device is appropriately recognized by the software tools, we can procee
 ```
 $ sudo dfup atxmega128a4u get bootloader-version
 $ sudo dfup atxmega128a4u flash --eeprom Chameleon-Mini.eep
-$ sudo dfup atxmega128a4u flash --eeprom Chameleon-Mini.eep
+$ sudo dfup atxmega128a4u flash Chameleon-Mini.hex
 $ sudo dfup atxmega128a4u atxmega128a4u flash Chameleon-Mini.hex
 $ sudo dfup atxmega128a4u launch
 ```
@@ -61,7 +61,7 @@ In the RevE case (slightly different chipset on the board), execute the followin
 ```
 $ sudo dfup atxmega32a4u get bootloader-version
 $ sudo dfup atxmega32a4u flash --eeprom Chameleon-Mini.eep
-$ sudo dfup atxmega32a4u flash --eeprom Chameleon-Mini.eep
+$ sudo dfup atxmega32a4u flash Chameleon-Mini.hex
 $ sudo dfup atxmega32a4u atxmega128a4u flash Chameleon-Mini.hex
 $ sudo dfup atxmega32a4u launch
 ```
