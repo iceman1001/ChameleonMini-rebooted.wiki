@@ -3,11 +3,11 @@
 
 ### How to flash a new firmware on the Chameleon on a linux-based OS? (Some Starting Points)
 
-## Scope: 
+## Scope 
 
 Note that all of the sections of this WIKI except for the first on UDEV-specific rules are applicable more generally to flashing the Chameleon bootloader on Unix systems. We prefer the utility `dfu-programmer` in place of the suggested `avr-dude` from the [RevG docs](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__getting_started.html) for a couple of reasons. First it is open source, freely available on GitHub and easy to compile. Secondly, the repository which provides the necessary `flip2` support for `avr-dude` is not recently maintained nor compatible with recent versions of Ubuntu Linux. The `dfu-programmer` utility should suffice to get the bootloader code installed on both RevE (rebooted) and RevG devices. 
 
-## Configure UDEV to handle the USB devices: 
+## Configure UDEV to handle the USB devices
 
 Following from this [#64](https://github.com/emsec/ChameleonMini/issues/64) post on the RevG board issues forum, we need to configure the UDEV rules which most modern Linux boxes are going to be using to plug-and-play with these devices. Add the following lines to `/etc/udev/rules.d/98-ChameleonMini.rules` (or create the file if it does not already exist on your system): 
 ```
@@ -34,7 +34,7 @@ $ dmesg | tail | grep -i dev
 to print the device name the RevE board is attached to. On my system this was something like `/dev/ttyACM0`. 
 Now you can continue on as in RevG post [#64](https://github.com/emsec/ChameleonMini/issues/64) to configure a serial terminal to communicate with the Chameleon board, or continue on with the flashing procedure below. 
 
-## Compiling `dfu-programmer` from source: 
+## Compiling `dfu-programmer` from source
 
 As numerous online forum posts indicate, if you have trouble flashing the Chameleon devices from within Linux, one thing to rule out is dependencies of the `dfu-programmer` utililty we will be using to do the chip programming. It's not too difficult to get this programmer compiled from its sources, so we will do just that below. Other under-documented (or at least under-acclaimed) utilities that might be useful to you include the following: `dfu-tool` and `dfu-util` (both can be installed by stock `apt-get install` commands on Debian variants). 
 
