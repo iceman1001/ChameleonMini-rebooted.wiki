@@ -76,3 +76,7 @@ $ sudo dfup atxmega32a4u flash Chameleon-Mini.hex
 $ sudo dfup atxmega32a4u reset
 ```
 The terminal output should indicate whether the flashing operation was a success or not. If so, congratulations on your new Chameleon firmware!
+
+## Troubleshooting 
+
+As indicated in [this post](https://github.com/iceman1001/ChameleonMini-rebooted/issues/11), there may be a problem with getting the DFU-compatible Chameleon board recognized on some systems due to differences in USB-2 versus USB-3 support. This could be a compatibility issue that can be fixed by upgrading the development packages for `libusb-dev` on your system. At any rate, if you have USB-3 on your system and are having difficulty getting the board recognized, try routing the connection to the Chameleon through an older USB-2 hub. *Other troubleshooting topics can be added here as well.*
