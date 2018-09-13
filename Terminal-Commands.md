@@ -242,7 +242,7 @@ RSSIMY<a id="rssi"></a>
 
 Returns the voltage measured at the antenna of the Chameleon, e.g., to detect the presence of an RF field or compare the field strength of different RFID readers.
 
-**Syntax:** `rssimy`\<ENTER\><br>
+**Syntax:** `rssimy?`\<ENTER\><br>
 *101:OK WITH TEXT<br>
 2648 mV*
 
