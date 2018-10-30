@@ -8,16 +8,16 @@ The Chameleon Mini RevE Rebooted can be use with a terminal or GUI. Since the us
 
 ## Use GUI application to communicate with the device
 * see [Windows - Chameleon Mini Rebooted GUI](https://github.com/iceman1001/ChameleonMini-rebootedGUI)
-Note: designed for RevE Rebooted and give you complete support for it.
+_designed for RevE Rebooted and give you complete support for it_
 
 * see [Multi OS - chamgo.qt](https://github.com/WolfgangMau/chamgo-qt) 
-Note: designed in GO in order to run on several OS's , use with RevE Rebooted
+_designed in GO in order to run on several OS's , use with RevE Rebooted_
 
-* see [Windows - ChameleonMini-RevG GUI](https://github.com/gtpy/ChameleonMini-RevG-GUI)
-Note: a spin-off which aims to give support to RevG / RevE rebooted.
+* see [Windows - ChameleonMini-RevG GUI](https://gitlab.com/Gtpy/ChameleonMini-RevG_GUI)
+_a spin-off which aims to give support to RevG / RevE rebooted_
 
 * see [android - Chameleon Mini Live Debugger](https://github.com/maxieds/ChameleonMiniLiveDebugger)
-Note:  designed for use with RevG boards but supports the core functionality of the RevE boards.
+_designed for use with RevG boards but supports the core functionality of the RevE boards_
 
 Finally and as a last resort
 * Use a stock serial terminal tty* interface (or `teraterm` on Windows) to communicate directly with the device.
