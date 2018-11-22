@@ -21,7 +21,7 @@ Use --suppress-bootloader-mem to ignore
 While stock flasher utility won't help you, your lord and savior [@iceman1001](https://github.com/iceman1001) faced the same problem ([#16](https://github.com/iceman1001/ChameleonMini-rebooted/issues/16#issuecomment-355342079)) and was able to fix it with Atmel Studio 7. You'll have to build the project with the software made by Microchip (Here be dragons) and then flash the device with the AVRISP mkII interface.
 
 Additionally, there is also a universal adapter from Proxgrind you can use ([front](http://www.icedev.se/proxmark3/rdv40/uni_adaptor_front.png), [back](http://www.icedev.se/proxmark3/rdv40/uni_adaptor_back.png)).
-For inquiries, email: info@rfidresearchgroup.com.
+Webshop: [Adaptor on Rfxsecure](https://www.rfxsecure.com/product/universal-flashing-adaptor-for-proxmark3-all-chameleonmini/)
 
 ## Restore rebooted original firmware (its_a_card.hex)
 (untested)
