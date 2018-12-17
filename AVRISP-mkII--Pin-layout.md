@@ -2,10 +2,10 @@
 
 ***
 
-`
-AVR <-> Chameleon
-VCC 	VCC
-GND 	GND
-MISO 	DAT
-RST(SCK) 	CLK
-`
+```
+AVR  <-> Chameleon
+VCC      VCC
+GND      GND
+MISO     DAT
+RST(SCK) CLK
+```
