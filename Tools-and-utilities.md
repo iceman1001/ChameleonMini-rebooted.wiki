@@ -8,7 +8,7 @@ The Chameleon Mini RevE Rebooted can be use with a terminal or GUI. Since the us
 
 ## Use GUI application to communicate with the device
 * see [Windows - Chameleon Mini Rebooted GUI](https://github.com/iceman1001/ChameleonMini-rebootedGUI)
-_designed for RevE Rebooted and give you complete support for it_
+_designed for RevE Rebooted, recently also RevG. It give you complete support for it_
 
 * see [Multi OS - chamgo.qt](https://github.com/WolfgangMau/chamgo-qt) 
 _designed in GO in order to run on several OS's , use with RevE Rebooted_
