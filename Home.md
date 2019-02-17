@@ -1,7 +1,5 @@
-# <img src='http://up.picr.de/31266522iw.jpg' border='0' alt='Bild'/>Mini RevE rebooted wiki
+# Chameleon Mini RevE Rebooted wiki
 <img src='http://up.picr.de/31266546xo.jpg' border='0' alt='Bild'/>
-
-***
 
 ## How to set up a development environment?
 
@@ -33,14 +31,10 @@ __ _AVR_DEVICE_NAME_ __ = atxmega32a4u
 
 After all changes rebuild the index.
 
-***
+# How to compile the firmware?
+## Linux
 
-## How to compile the firmware?
-
-### OS: Linux
-
-Debian, Ubuntu, ...
-
+Debian, Ubuntu
 
 **Requirements:** 
 
@@ -53,17 +47,17 @@ Debian, Ubuntu, ...
 
 **Install packages:**
 
-`sudo apt-get install avr-libc binutils-avr gcc-avr avrdude libusb-dev`
+```sh
+sudo apt-get install avr-libc binutils-avr gcc-avr avrdude libusb-dev
+```
 
 **Clone the latest version to your local system:**
-
-`git clone https://github.com/iceman1001/ChameleonMini-rebooted.git`
-
-`cd ChameleonMini-rebooted`
-
-`cd Firmware/Chameleon-Mini` 
-
-`make` 
+```sh
+git clone https://github.com/iceman1001/ChameleonMini-rebooted.git
+cd ChameleonMini-rebooted
+cd Firmware/Chameleon-Mini
+make
+```
 
 If everything compiles you will find two new files in the current directory:
 - Chameleon-Mini.eep
@@ -73,9 +67,7 @@ You need to upload these two files using either avr-dude or dfu-programmer.
 On some/most Linux systems there seems to be a problem when using USB3 ports. This can result in errors when trying to upload or not even finding the correct mcu type.
 A temporary solution might be to bring these two files over to a Windows pc and upload them using the bootloader.exe program of maybe even with the AVR Flip programmer. More on this later.
 
-
-
-### OS: Windows
+## Windows
 
 **Requirements:**
 
@@ -101,8 +93,7 @@ A temporary solution might be to bring these two files over to a Windows pc and 
 
 If the setup is done --> start Cygwin and navigate to the firmware folder where the makefile is located and run `make`.
 
-
-### OS: Mac OSX
+## Mac OSX
 
 **Requirements:**
 * xcode
@@ -112,13 +103,14 @@ If the setup is done --> start Cygwin and navigate to the firmware folder where 
 
 **Install packages:**
 
-`xcode-select --install`
-
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-
-`brew tap osx-cross/avr`
-
-`brew install avr-gcc` 
+```sh
+xcode-select --install
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew tap osx-cross/avr
+brew install avr-gcc
+```
 
 not needed yet, but maybe in the future, for creating the bootloader:
-`brew install srecord`
+```sh
+brew install srecord
+```
