@@ -6,5 +6,5 @@ The following configurations are currently supported:
 * **MF_ULTRALIGHT**: Emulates a MiFare Ultralight card
 * **MF_CLASSIC_1K**: Emulates a MiFare Classic 1k card
 * **MF_CLASSIC_4K**: Emulates a MiFare Classic 4k card
-* **MF_DETECTION**: Chameleon-Mini acts as a reader and can detect a MiFare card
+* **MF_DETECTION**: Emulates a MiFare Classic 1k card and saves nonces which can be used for mfkey32 attack in GUI
 
