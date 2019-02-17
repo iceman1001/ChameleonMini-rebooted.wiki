@@ -23,12 +23,12 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="03eb", ATTRS{idProduct}=="2fde", GROUP="use
 You find the file with these [udev rules](https://github.com/iceman1001/ChameleonMini-rebooted/blob/master/Drivers/98-ChameleonMini.rules) here.
 
 Next, restart the UDEV service to make sure that these rules are getting parsed: 
-```
+```sh
 $ sudo service udev restart
 $ sudo udevadm control --reload
 ```
 Once you have this setup, plugging in the device over USB should create the DEV handler `/dev/chameleonE`. NOTE: I actually had trouble getting the RevE device recognized this way. To see what the device defaults are run 
-```
+```sh
 $ dmesg | tail | grep -i dev
 ```
 to print the device name the RevE board is attached to. On my system this was something like `/dev/ttyACM0`. 
@@ -39,7 +39,7 @@ Now you can continue on as in RevG post [#64](https://github.com/emsec/Chameleon
 As numerous online forum posts indicate, if you have trouble flashing the Chameleon devices from within Linux, one thing to rule out is dependencies of the `dfu-programmer` utililty we will be using to do the chip programming. It's not too difficult to get this programmer compiled from its sources, so we will do just that below. Other under-documented (or at least under-acclaimed) utilities that might be useful to you include the following: `dfu-tool` and `dfu-util` (both can be installed by stock `apt-get install` commands on Debian variants). 
 
 To compile `dfu-programmer` from source execute the following commands in your home directory: 
-```
+```sh
 $ git clone https://github.com/dfu-programmer/dfu-programmer.git
 $ cd dfu-programmer
 $ ./bootstrap.sh
@@ -53,13 +53,13 @@ $ alias dfup="$HOME/dfu-programmer/src/dfu-programmer"
 Follow the instructions on [this page](https://github.com/iceman1001/ChameleonMini-rebooted/wiki) to generate your binary `Chameleon-Mini.eep` and `Chameleon-Mini.hex` files which we will be flashing to the Chameleon device. Next, put the device in *bootloader mode* as [described here](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Flashing---windows#process) (or [here](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__getting_started.html) for RevG devices): keep the black button pressed from off to plugging in the board over USB to your Linux box configured as above. 
 
 At this point you should have a working DFU device that can be recognized by the Linux box. Verify that this is the case by running: 
-```
+```sh
 $ lsusb                 # locate your Chameleon device
 $ sudo dfu-tool -v list # verify it's recognized as a DFU-programmable device
 ```
 ### REV G
 Once the device is appropriately recognized by the software tools, we can proceed to flash the chip. In the RevG case, run the following commands (see [here](https://gist.github.com/dev-zzo/88bd6e78dc62e2ed32616c4889151f8a) for reference): 
-```
+```sh
 $ sudo dfup atxmega128a4u get bootloader-version
 $ sudo dfup atxmega128a4u flash --eeprom Chameleon-Mini.eep
 $ sudo dfup atxmega128a4u flash Chameleon-Mini.hex
@@ -67,7 +67,7 @@ $ sudo dfup atxmega128a4u launch
 ```
 ### REV E rebooted
 In the RevE case (slightly different chipset on the board), execute the following (*TODO: untested*): 
-```
+```sh
 $ sudo dfup atxmega32a4u get bootloader-version
 $ sudo dfup atxmega32a4u flash --eeprom Chameleon-Mini.eep
 $ sudo dfup atxmega32a4u flash Chameleon-Mini.hex
