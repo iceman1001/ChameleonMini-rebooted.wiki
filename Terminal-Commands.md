@@ -12,6 +12,8 @@ The current firmware supports the following commands:
 * **[VERSIONMY](#version)**
 * **[CONFIGMY](#config)**
 * **[UIDMY](#uid)**
+* **[ATQAMY](#atqa)**
+* **[SAKMY](#sak)**
 * **[READONLYMY](#readonly)**
 * **[UPLOADMY](#upload)**
 * **[DOWNLOADMY](#download)**
@@ -25,6 +27,7 @@ The current firmware supports the following commands:
 * **[HELPMY](#help)**
 * **[RSSIMY](#rssi)**
 * **[DETECTIONMY](#detection)**
+* **[SPI_FLASHINFOMY](#flashinfo)**
 
 ### Command return codes
 
@@ -98,6 +101,32 @@ Returns the UID of a card in the current slot.<br>
 Sets a new UID, passed in hexadecimal notation.<br/>
 **Syntax:** `uidmy=9E63BC03A`<br>
 *101:OK WITH TEXT*<br>
+
+ATQAMY<a id="atqa"></a>
+----
+^[Top](#top)
+
+Returns the ATQA of a card in the current slot.<br>
+**Syntax:** `atqamy?`<br>
+*101:OK WITH TEXT<br>
+0044<br>*
+
+Sets a new ATQA, passed in hexadecimal notation. Must be four (4) digits.<br/>
+**Syntax:** `atqamy=0004`<br>
+*100:OK*<br>
+
+SAKMY<a id="sak"></a>
+----
+^[Top](#top)
+
+Returns the SAK of a card in the current slot.<br>
+**Syntax:** `sakmy?`<br>
+*101:OK WITH TEXT<br>
+04<br>*
+
+Sets a new SAK, passed in hexadecimal notation. Must be two (2) digits.<br/>
+**Syntax:** `sakmy=04`<br>
+*100:OK*<br>
 
 READONLYMY<a id="readonly"></a>
 ----
@@ -246,7 +275,6 @@ Returns the voltage measured at the antenna of the Chameleon, e.g., to detect th
 *101:OK WITH TEXT<br>
 2648 mV*
 
-
 DETECTIONMY<a id="detection"></a>
 ----
 ^[Top](#top)
@@ -255,6 +283,22 @@ Performs the MF Classic Key attack to a reader.
 
 **Syntax:** `detectionmy?`\<ENTER\><br>
 *100:OK<br>*
+
+SPI_FLASHINFOMY<a id="flashinfo"></a>
+----
+^[Top](#top)
+
+Returns information about the embedded flash memory.
+
+**Syntax:** `spi_flashinfomy`\<ENTER\><br>
+*101:OK WITH TEXT<br/>
+Manufacturer ID: 1fh<br/>
+Family code: 1<br/>
+Density code: 5<br/>
+MLC Code: 0<br/>
+Product version: 0<br/>
+Flash memory size: 8-Mbit (1024-KByte)<br/>*
+
 
 <br/><br/>
 *Props to @AndreasBujok for the layout*
