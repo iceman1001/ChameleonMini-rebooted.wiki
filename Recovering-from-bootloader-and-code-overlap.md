@@ -17,7 +17,7 @@ Checking memory from 0x0 to 0x6FFF...  Empty.
 Bootloader and code overlap.
 Use --suppress-bootloader-mem to ignore
 ```
-## Flashing with Atmel Studio 7 and ACRISP mkII
+## Flashing with Atmel Studio 7 and AVRISP mkII
 While stock flasher utility won't help you, your lord and savior [@iceman1001](https://github.com/iceman1001) faced the same problem ([#16](https://github.com/iceman1001/ChameleonMini-rebooted/issues/16#issuecomment-355342079)) and was able to fix it with Atmel Studio 7. You'll have to build the project with the software made by Microchip (Here be dragons) and then flash the device with the AVRISP mkII interface.
 
 Additionally, there is also a universal adapter from Proxgrind you can use ([front](http://www.icedev.se/proxmark3/rdv40/uni_adaptor_front.png), [back](http://www.icedev.se/proxmark3/rdv40/uni_adaptor_back.png)).
