@@ -50,7 +50,7 @@ C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>BOOT_LOADER_EXE.exe
 old_driver_bootloader
 dfu-old-driver: no device present.
 
-C:\Users\anon\Desktop\Chameleon RevE Rebooted\>
+C:\Users\anon\Desktop\Chameleon_RevE_Rebooted\>
 ```
 
 
