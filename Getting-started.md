@@ -10,7 +10,7 @@ Your can simply test and use (A and B), or learn the basics (1 to 5) by just rea
  * Step 3 : [Get ready to flash: "bootloader" mode](#get-ready-to-flash-bootloader-mode)
  * Step 4 : [Flash your firmware](#flash-your-firmware)
  * Step 5 or B : [Chameleon Mini RevE Rebooted Usage 101](#chameleon-mini-reve-rebooted-usage-101)
- * Bonus step : [no more light - go back to stock](#no-more-light-go-back-to-stock).
+ * Bonus step : [No more light - go back to stock](#no-more-light-go-back-to-stock).
 
 ## Plug & play start check with GUI
 
