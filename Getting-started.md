@@ -1,16 +1,18 @@
 # Getting started (Windows beginners walkthrough)
 
-Some directions for Chameleon Mini RevE Rebooted beginners, so that they can quickly start to use it.
+Some directions for **Chameleon Mini RevE Rebooted** beginners, so that they can quickly start to use it.
 
 **Do Windows before anything else if your goal is to get RevE working fast**. It is the easiest way. On Linux and OSX, the GUI might not work depending on the firmware version you have, flashing may pay a pain, and tempted to build firmwares, you might burn too much time on some traditional compilation and environment issues. This is for **Windows 10**, but might work on 7 and 8. Working on a Windows VM is possible, it worked perfectly for me.
 
-## Plug & play start check
+## Plug & play start check with GUI
 
 Just **check your device can be talked with** on Windows. This should be plug & play. Plug your device in USB port (USB 2 and 3 have been working for me, either within hub or directly plugged to a USB port), and fire a GUI tool up:
  * the one from this repo creator, [Chameleon Mini Rebooted GUI](https://github.com/iceman1001/ChameleonMini-rebootedGUI)
  * [this one from Lab401](https://lab401.com/products/chameleon-mini/software.zip), based on Chameleon Mini Rebooted GUI. This will be a simplest choice, as it is portable, and comes with executables that would be needed later in "Extras" folder
 
 The output console of GUI tool should say `Success, found Chameleon Mini device on 'COMX' with Firmware RevE rebooted installed`.
+
+From now on, you can learn how to flash a firmware in next steps, or [jump straight into usage](#chameleon-mini-reve-rebooted-usage-101).
 
 ## Get ready to flash: "bootloader" mode
 
@@ -53,7 +55,7 @@ Close GUI, disconnect USB RevE, connect it back and fire the GUI (you got from f
 
 For now (?) RevE **can only help getting a first key from a dialogue with a reader, randomize/set UIDs to simulate on readers, and simulate various copied cards**, on **MIFARE** setups only.
 
-Once set and plugged, a RevE is seen as a USB modem, and can be talked with using a "serial" terminal, with AT compliant commands, or with a dedicated GUI, like the one you got from the first step. GUI also have a terminal functionality, in case you want to [play with commands](Terminal-Commands) instead of clicking, or use commands that are not implemented in GUI (like "READONLY"). Just note that for any linked firmware in this page, you must add "MY" at the end of each command. (i.e. commands names all end with "my"). If you compiled the firmware by yourself from this repo recently, you should not have the "my" suffix.
+Once set and plugged, a RevE is seen as a USB modem, and can be talked with using a "serial" terminal, with AT compliant commands, or with a [GUI](Tools-and-utilities), like the one you got from the first step. GUI also have a terminal functionality, in case you want to [play with commands](Terminal-Commands) instead of clicking, or use commands that are not implemented in GUI (like "READONLY"). Just note that for any linked firmware in this page, you must add "MY" at the end of each command. (i.e. commands names all end with "my"). If you compiled the firmware by yourself from this repo recently, you should not have the "my" suffix.
 
 RevE has 8 "cards" slots you can use to simulate cards/UIDs and : 
  * each slot can be setup with its [own configuration](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Configurations) (reader sniff, card copy emulation, or UID player). You have to select the slots you want to set in the GUI by ticking the slot check, tuning settings, then clicking "Apply" (with command line
