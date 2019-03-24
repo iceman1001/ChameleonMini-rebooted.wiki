@@ -10,7 +10,7 @@ Your can simply test and use (A and B), or learn the basics (1 to 5) by just rea
  * Step 3 : [Get ready to flash: "bootloader" mode](#get-ready-to-flash-bootloader-mode)
  * Step 4 : [Flash your firmware](#flash-your-firmware)
  * Step 5 or B : [Chameleon Mini RevE Rebooted Usage 101](#chameleon-mini-reve-rebooted-usage-101)
- * Bonus step : no more light - go back to stock.
+ * Bonus step : [no more light - go back to stock](#no-more-light-go-back-to-stock).
 
 ## Plug & play start check with GUI
 
@@ -59,19 +59,21 @@ If need be, you can also put in bootloader mode by unplugging USB, pressing the 
  * for an existing downloaded firmware: put the "myfile.bin" and "myfilee.bin" files (that you downloaded in ZIP files during [previous step](#get-or-compile-a-firmware) in the same folder than "BOOT_LOADER_EXE.exe" (this should be "Extras"), and double click the "BOOT_LOADER_EXE.exe". Done.
  * for a compiled firmware: get other needed tools from Software / FlashTools [in this repo](https://github.com/iceman1001/ChameleonMini-rebooted/tree/master/Software/FlashTools), and put it in the same folder than "BOOT_LOADER_EXE.exe". Put the ".hex" and ".eep" files you got from compiling in previous step in the same folder, and fire "flash.bat" up. The script will fire up "BOOT_LOADER_EXE.exe" by itself at the end
 
-A successful firmware flash will show this:
-`old_driver_bootloader`
-`Erasing flash...  Success`
-`Checking memory from 0x0 to 0x6FFF...  Empty.`
-`0%                            100%  Programming 0x20 bytes...`
-`[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success`
-`0%                            100%  Reading 0x400 bytes...`
-`0%                            100%  Programming 0x5B00 bytes...`
-`[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success`
-`0%                            100%  Reading 0x7000 bytes...`
-`load_success!`
+A successful firmware flash will show this:  
+```
+old_driver_bootloader 
+Erasing flash...  Success 
+Checking memory from 0x0 to 0x6FFF...  Empty. 
+0%                            100%  Programming 0x20 bytes... 
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success 
+0%                            100%  Reading 0x400 bytes... 
+0%                            100%  Programming 0x5B00 bytes... 
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success 
+0%                            100%  Reading 0x7000 bytes... 
+load_success!
+```
 
-More detailed instructions on flashing, including case where you compiled your firmware can be found [on this wiki](Flashing---windows).
+More detailed instructions on flashing, including case where you compiled your firmware can be found [on this wiki](Flashing---windows). You will find useful screenshots of the process starting page 6 of this [German PDF walkthrough](http://www.icedev.se/chameleon_mini_revE/ChameleonMini_RevE_Rebooted_DE.pdf).
 
 Close GUI, disconnect USB RevE, connect it back and fire the GUI (you got from first step) up once again. Now **you should be all set**.
 
@@ -88,19 +90,46 @@ RevE has 1 usage button (the black one), with a "short press" (referred as BUTTO
 
 The red button is used to power-on the device when used stand-alone on battery. You have to keep the red button pressed to use the black one when using RevE stand-alone on battery.
 
-### Dialogue
+### Dialogue with RevE
 Once set and plugged, a RevE is seen as a USB modem, and can be talked with using a "serial" terminal, with AT compliant commands, or with a [GUI](Tools-and-utilities), like the one you got from the [first step](#plug--play-start-check-with-gui). 
 
-GUI also have a terminal functionality, in case you want to [play with commands](Terminal-Commands) instead of clicking, or use commands that are not implemented in GUI (like "READONLY"). Just note that for any linked firmware in this page, you must add "MY" at the end of each command. (i.e. commands names all end with "my"). If you compiled the firmware by yourself from this repo recently, you should not have the "my" suffix.
+Some GUI also have a terminal functionality, in case you want to [play with commands](Terminal-Commands) instead of clicking, or use commands that are not implemented in GUI (like "READONLY"). Just note that for any linked firmware in this page, you must add "MY" at the end of each command. (i.e. commands names all end with "MY"). If you compiled the firmware by yourself from this repo recently, you should not have the "my" suffix.
 
 ### Slots and configuration
 RevE has 8 cards "slots" you can use to simulate cards/UIDs and : 
- * each slot can be setup with its [own configuration](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Configurations) (reader sniff, card copy emulation, or UID player). You have to select the slots you want to set in the GUI by ticking the slot check, tuning settings, then clicking "Apply" (with command line
- * to simulate a card, you have to "Upload Dump" on current "active" slot, that you can choose with "Set Active"
+ * each slot can be setup with its [own configuration](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Configurations) (reader sniff, card copy emulation, or UID player), called "Mode" in GUI, and "CONFIG" in command line. You have to select the slots you want to set in the GUI by ticking the slot check, tuning settings, then clicking "Apply"
+ * to simulate a card, you have to "Upload Dump" on current "active" slot, that you can choose with "Set Active" on GUI
  * RevE does not copy cards. You can copy/dump cards with another reader device like proxmark3, and cheapest SLC3711 or ACR122 readers
  * slots are numbered from 1 to 8 in GUI, but from 0 to 7 in command line
  * you can only do MIFARE 4k stuff on 1st slot. Others can do MIFARE 1k and Ultralight
- * button function can be set for short and long press, and can be set to "SWITCHCARD" (go to next slot), "CLOSED" (no operation), or various UID change functions
+ * button function can be set for short ("Button" in GUI, "BUTTON" in command line) and long press ("Btn Long" in GUI, "BUTTON_LONG" in command line), and can be set to "SWITCHCARD" (go to next slot), "CLOSED" (no operation), or various UID change functions (increment, decrement, random)
+ * in command line terminal, you set an active slot with `SETTING(MY)=X` (where X is a slot number, from 0 to 7). Then you can set "CONFIG" ("Mode" in GUI), "BUTTON", "BUTTON_LONG" and so. Uploading a dump if done with XMODEM and will most probably be painful to achieve.
+
+![Slots configuration with GUI](https://user-images.githubusercontent.com/34060135/37828799-90af7bba-2e94-11e8-98d2-d832ddfd720d.jpg)
+
+"MF_DETECTION" configuration (or "Mode" in GUI) is set to implement the "reader attack", which will try to infer a MIFARE key from data sent by reader. Once this scenario played out in stand-alone, you have to get back to GUI, select the "MF_DETECTION" set slot, and use the "mfkey32" button to try and get a MIFARE key that would fit a MIFARE card. You can then proceed with other attacks on card using this key. This is [briefly explained in a video from Lab401](https://lab401.com/blogs/academy/chameleon-mini-mifare-cracking-via-the-reader-attack).
 
 ### Modding cards dumps
 The "Dump Management" GUI tab is useful to open cards dumps and change them if needed. Use a "Template" to highlight cards keys and ACL. If you open a dump here, then you won't be able to upload the same file in a slot while loaded. Save your opened dump in another file, or close and reopen GUI.
+
+![Modding dumps in GUI](https://user-images.githubusercontent.com/34060135/37828804-942a1a3e-2e94-11e8-895c-339078081a95.jpg)
+
+## No more light: go back to stock
+
+If you played too much with firmware flashing tools, end up with a bricked non lighting RevE, that is not even recognized as ATxmega32a4U on Windows devices tree in [bootloader mode](#get-ready-to-flash-bootloader-mode), and get such a message while [flashing following this guide](#flash-your-firmware): 
+```
+old_driver_bootloader
+dfu-old-driver: no device present.
+```
+Then you may have "soft-bricked" your device. Do not panic and go back to stock brick, doing so:
+ * go back to Windows
+ * get the 2 ".hex" files from [Firmware / Compiled directory in this repo](https://github.com/iceman1001/ChameleonMini-rebooted/tree/master/Firmware/Compiled)
+ * rename:
+   * "ChameleonMiniRDV2.0_ATxmega32A4U.hex" as "Chameleon-Mini.eep"
+   * "ITS_A_CARD.hex" as "Chameleon-Mini.hex"
+ * go in [bootloader mode](#get-ready-to-flash-bootloader-mode) the "black button long press" way
+ * flash the ".hex" and ".eep" files [as described in this page](#flash-your-firmware) (and **NOT another way**!), just like if it was a firmware you compiled, with "flash.bat"
+
+If you cannot manage to fire "BOOT_LOADER_EXE.exe" up (errors while launching), get sure to have [required Visual C++ Redistributable](#flash-your-firmware), [reinstall DFU driver](#get-ready-to-flash-bootloader-mode) if need be, and remove any "libusb0.dll" file from your "BOOT_LOADER_EXE.exe" if any.
+
+Now your RevE should be blinking again (but may not be functioning normally yet). You can proceed to flash it again with a sane functioning firmware [like told in this page](#get-or-compile-a-firmware).
