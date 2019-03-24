@@ -2,7 +2,15 @@
 
 Some directions for **Chameleon Mini RevE Rebooted** beginners, so that they can quickly start to use it.
 
-**Do Windows before anything else if your goal is to get RevE working fast**. It is the easiest way. On Linux and OSX, the GUI might not work depending on the firmware version you have, flashing may pay a pain, and tempted to build firmwares, you might burn too much time on some traditional compilation and environment issues. This is for **Windows 10**, but might work on 7 and 8. Working on a Windows VM is possible, it worked perfectly for me.
+**Do Windows before anything else if your goal is to get RevE working fast**. It is the easiest way. On Linux and OSX, the GUI might not work depending on the firmware version you have, flashing may be a pain, and tempted to build firmwares or play with serial terminal, you might burn too much time on some traditional compilation and environment issues. This is for **Windows 10**, but might work on 7 and 8. Working on a Windows VM is possible, it worked perfectly for me.
+
+Your can simply test and use (A and B), or learn the basics (1 to 5) by just reading the whole page: 
+ * Step 1 or A : [Plug & play start check with GUI](#plug--play-start-check-with-gui)
+ * Step 2 : [Get or compile a firmware](#get-or-compile-a-firmware)
+ * Step 3 : [Get ready to flash: "bootloader" mode](#get-ready-to-flash-bootloader-mode)
+ * Step 4 : [Flash your firmware](#flash-your-firmware)
+ * Step 5 or B : [Chameleon Mini RevE Rebooted Usage 101](#chameleon-mini-reve-rebooted-usage-101)
+ * Bonus step : no more light.
 
 ## Plug & play start check with GUI
 
@@ -10,23 +18,9 @@ Just **check your device can be talked with** on Windows. This should be plug & 
  * the one from this repo creator, [Chameleon Mini Rebooted GUI](https://github.com/iceman1001/ChameleonMini-rebootedGUI)
  * [this one from Lab401](https://lab401.com/products/chameleon-mini/software.zip), based on Chameleon Mini Rebooted GUI. This will be a simplest choice, as it is portable, and comes with executables that would be needed later in "Extras" folder
 
-The output console of GUI tool should say `Success, found Chameleon Mini device on 'COMX' with Firmware RevE rebooted installed`.
+A red LED should be lighted on on the RevE. The output console of GUI tool should say `Success, found Chameleon Mini device on 'COMX' with Firmware RevE rebooted installed`, and the "Settings" tab of GUI should show "CONNECTED" green strap. If not, try to click "Connect", plug/unplug device, change USB cable and other basic USB devices trial & error kungfu.
 
 From now on, you can learn how to flash a firmware in next steps, or [jump straight into usage](#chameleon-mini-reve-rebooted-usage-101).
-
-## Get ready to flash: "bootloader" mode
-
-The RevE need to be put in so called "bootloader" mode, where it will loose functionality, but be ready to get written on, so that we can change internal program (called "firmware").
-
-**Put your RevE in boot loader mode**, directly from the GUI ("Settings" tab, then "Upgrade" button). Your RevE should be connected back as a new unknown USB device, and LED should stop lighting. Close the GUI. 
-
-If need be, you can also put in bootloader mode by unplugging USB, pressing the black button, and plugging the USB while still pressing the button.
-
-**Setup the Atmel DFU drivers** for your "bootloader" mode plugged RevE, so that device is correctly recognized and can be flashed. To do so in Windows:
- * get the ["Drivers" files from this repo](https://github.com/iceman1001/ChameleonMini-rebooted/tree/master/Drivers). The better choice would be to get all files from this repo by choosing "Clone or Download", and then "Download ZIP", on the [main repo page](https://github.com/iceman1001/ChameleonMini-rebooted)), as other files will be needed later
- * in Windows, open "Devices manager". Open Windows start menu and type "Devices manager", or right click on computer icon in desktop, select "Properties", then "Device manager" in the left pane 
- * right click on unknown USB device within "Devices manager" devices tress, and choose "Update driver". Then points the driver setup assistant to the "Drivers" directory you downloader from this repo, and DFU driver it will be setup. You can also right-click the ".inf" file in Drivers / DFU Driver, then select "Install", but the "Devices manager" graphical way will give you immediate and visual results on driver setup success
- * you should then see your previously unknown USB device marked as Atmel USB Devices / ATxmega32A4U on the "Devices manager" devices tree
 
 ## Get or compile a firmware
 
@@ -37,6 +31,20 @@ If need be, you can also put in bootloader mode by unplugging USB, pressing the 
  * build your one from this repo: 
    * I do not advise to compile a firmware for a quick startup. Managed to do it on a Debian-based Linux, [as described in this wiki](Flashing-Linux-(Unix)), and on OSX, with some tuning I described in issue [#89](https://github.com/iceman1001/ChameleonMini-rebooted/issues/89). I advise NOT to attempt any flashing with Linux or OSX for now, or you may have a bad time
    * If you choose to compile anyway, and succeeded to do so, just get the ".hex" and ".eep" files built by successful compilation and consider it firmware
+
+## Get ready to flash: "bootloader" mode
+
+The RevE need to be put in so called "bootloader" mode, where it will loose functionality, but be ready to get written on, so that we can set internal program. If you put a CR2032 battery button in your device already, well remove it (flashing with battery might be dangerous).
+
+**Put your RevE in boot loader mode**, directly from the GUI ("Settings" tab, then "Upgrade" button). Your RevE should be connected back as a new unknown USB device, and LED should stop lighting. Close the GUI. 
+
+If need be, you can also put in bootloader mode by unplugging USB, pressing the black button, and plugging the USB while still pressing the button.
+
+**Setup the Atmel DFU drivers** for your "bootloader" mode plugged RevE, so that device is correctly recognized and can be flashed. To do so in Windows:
+ * get the ["Drivers" files from this repo](https://github.com/iceman1001/ChameleonMini-rebooted/tree/master/Drivers). The better choice would be to get all files from this repo by choosing "Clone or Download", and then "Download ZIP", on the [main repo page](https://github.com/iceman1001/ChameleonMini-rebooted)), as other files will be needed later
+ * in Windows, open "Devices manager". Open Windows start menu and type "Devices manager", or right click on computer icon in desktop, select "Properties", then "Device manager" in the left pane 
+ * right click on unknown USB device within "Devices manager" devices tress, and choose "Update driver". Then points the driver setup assistant to the "Drivers" directory you downloader from this repo, and DFU driver it will be setup. You can also right-click the ".inf" file in Drivers / DFU Driver, then select "Install", but the "Devices manager" graphical way will give you immediate and visual results on driver setup success
+ * you should then see your previously unknown USB device marked as Atmel USB Devices / ATxmega32A4U on the "Devices manager" devices tree
 
 ## Flash your firmware
 
@@ -54,6 +62,10 @@ Close GUI, disconnect USB RevE, connect it back and fire the GUI (you got from f
 ## Chameleon Mini RevE Rebooted Usage 101
 
 For now (?) RevE **can only help getting a first key from a dialogue with a reader, randomize/set UIDs to simulate on readers, and simulate various copied cards**, on **MIFARE** setups only.
+
+RevE can be used "stand-alone", while not plugged, if you put a CR2032 button battery in it. You have to open the device (with help of a plastic card or plectrum, but no metallic tool, to avoid damage). The battery should always be removed before any flashing operation.
+
+RevE has 1 usage button (the black one), with a "short press", "long press", and "long press while plugging USB" usage ([bootloader](#get-ready-to-flash-bootloader-mode) mode). The red button is used to power-on the device when used stand-alone on battery. You have to keep the red button pressed to use the black one when stand-alone on battery.
 
 Once set and plugged, a RevE is seen as a USB modem, and can be talked with using a "serial" terminal, with AT compliant commands, or with a [GUI](Tools-and-utilities), like the one you got from the [first step](#plug--play-start-check-with-gui). GUI also have a terminal functionality, in case you want to [play with commands](Terminal-Commands) instead of clicking, or use commands that are not implemented in GUI (like "READONLY"). Just note that for any linked firmware in this page, you must add "MY" at the end of each command. (i.e. commands names all end with "my"). If you compiled the firmware by yourself from this repo recently, you should not have the "my" suffix.
 
