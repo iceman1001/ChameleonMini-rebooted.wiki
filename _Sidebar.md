@@ -1,6 +1,6 @@
 ### Chameleon mini RevE
-[Home](Home)
-[Getting started](Getting-started)
+[Home](Home)  
+[Getting started](Getting-started)  
 #### Compiling
 [Windows](Home#windows)  
 [Linux](Home#linux)  
