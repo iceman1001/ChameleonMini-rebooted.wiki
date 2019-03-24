@@ -1,6 +1,7 @@
-### Chameleon mini RevE
+### Chameleon mini RevE Rebooted
 [Home](Home)  
 [Getting started](Getting-started)  
+[Basic usage](Getting-started#chameleon-mini-reve-rebooted-usage-101)  
 #### Compiling
 [Windows](Home#windows)  
 [Linux](Home#linux)  
@@ -16,6 +17,7 @@
 #### Low-level development & Hardware
 [AVRISP mkII Pin layout](AVRISP-mkII--Pin-layout)  
 #### Rescue kit
+[No more light: back to stock](Getting-started#no-more-light-go-back-to-stock)  
 [Recovering from bootloader and code overlap](Recovering-from-bootloader-and-code-overlap)  
 #### Resources
 [External documents](Documents)  
