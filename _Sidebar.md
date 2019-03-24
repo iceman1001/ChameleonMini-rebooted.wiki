@@ -1,22 +1,22 @@
-# Chameleon mini RevE Wiki
+## Chameleon mini RevE Wiki
  * [Home](Home)
-## Getting started
-## Compiling
+### Getting started
+### Compiling
  * [Windows](Home#windows)
  * [Linux](Home#linux)
  * [OSX](Home#mac-osx)
-## Flashing
+### Flashing
  * [Windows](Flashing---windows)
  * [Linux](Flashing-Linux-(Unix))
-## Clients and GUI
+### Clients and GUI
  * [Tools and utilities](Tools-and-utilities)
-## Usage reference
+### Usage reference
  * [Terminal commands](Terminal-Commands)
  * [Slots configuration](Configurations)
-## Low-level development & Hardware
+### Low-level development & Hardware
  * [AVRISP mkII Pin layout](AVRISP-mkII--Pin-layout)
-## Rescue kit
+### Rescue kit
  * [Recovering from bootloader and code overlap](Recovering-from-bootloader-and-code-overlap)
-## Resources
+### Resources
  * [External documents](Documents)
 ## Misc
