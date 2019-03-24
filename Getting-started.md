@@ -85,6 +85,8 @@ For now (?) RevE **can only help getting a first key from a dialogue with a read
 ### Stand-alone with button battery
 RevE can be used "stand-alone", while not plugged, if you put a CR2032 button battery in it. You have to open the device (with help of a plastic card or plectrum, but no metallic tool, to avoid damage). The battery should always be removed before any flashing operation.
 
+![Button battery on RevE](http://cdn.shopify.com/s/files/1/2175/8571/products/Chameleon-Mini-2_1024x1024.png?v=1502057920)
+
 ### Buttons
 RevE has 1 usage button (the black one), with a "short press" (referred as BUTTON in commands and GUI), "long press" (BUTTON_LONG), and "long press while plugging USB" usage ([bootloader](#get-ready-to-flash-bootloader-mode) mode). 
 
