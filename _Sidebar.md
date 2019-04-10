@@ -8,7 +8,8 @@
 [OSX](Home#mac-osx)  
 #### Flashing
 [Windows](Flashing---windows)  
-[Linux](Flashing-Linux-(Unix))  
+[Linux](Flashing-Linux-(Unix))
+[OSX](Flashing-OSX)
 #### Clients and GUI
 [Tools and utilities](Tools-and-utilities)  
 #### Usage reference
