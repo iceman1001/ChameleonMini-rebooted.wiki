@@ -99,6 +99,7 @@ If the setup is done --> start Cygwin and navigate to the firmware folder where 
 * xcode
 * homebrew
 * avr-gcc
+* avr-binutils
 
 
 **Install packages:**
@@ -107,10 +108,13 @@ If the setup is done --> start Cygwin and navigate to the firmware folder where 
 xcode-select --install
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew tap osx-cross/avr
-brew install avr-gcc
+brew install avr-gcc avr-binutils avrdude
 ```
 
 not needed yet, but maybe in the future, for creating the bootloader:
 ```sh
 brew install srecord
 ```
+
+**Compile:**
+Just run ```make```  in the firmware folder
