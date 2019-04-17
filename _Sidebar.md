@@ -16,7 +16,7 @@
 [Terminal commands](Terminal-Commands)  
 [Slots configuration](Configurations)  
 #### Low-level development & Hardware
-[AVRISP mkII Pin layout](AVRISP-mkII--Pin-layout)  
+[How to program with AVRISP mkII](How-to-program-with-AVRISP-mkII)  
 [Reference fuses and lockbits](Reference-fuses-and-lockbits)
 #### Rescue kit
 [No more light: back to stock](Getting-started#no-more-light-go-back-to-stock)  
