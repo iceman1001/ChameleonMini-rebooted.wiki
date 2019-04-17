@@ -22,9 +22,10 @@ Here is the overall pin you need to connect together. The pins are written in li
 
  ##  Example of wiring
 
-Here is an example of wiring without a special adapter.
+Here is an example of wiring without a special adapter. Disregard the LED, which is here for convenience.
 
-![wiring](https://user-images.githubusercontent.com/1651201/56315010-f78ff800-6156-11e9-9ab7-b852e1a40093.png)
+![wiring](https://user-images.githubusercontent.com/1651201/56315483-1642be80-6158-11e9-8f72-f2946d7e3695.png)
+
 
 ## Upload in Atmel 7
 
