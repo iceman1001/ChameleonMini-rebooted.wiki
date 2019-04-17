@@ -17,6 +17,7 @@
 [Slots configuration](Configurations)  
 #### Low-level development & Hardware
 [AVRISP mkII Pin layout](AVRISP-mkII--Pin-layout)  
+[Reference fuses and lockbits](Reference-fuses-and-lockbits)
 #### Rescue kit
 [No more light: back to stock](Getting-started#no-more-light-go-back-to-stock)  
 [Recovering from bootloader and code overlap](Recovering-from-bootloader-and-code-overlap)  
