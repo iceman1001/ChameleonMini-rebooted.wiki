@@ -1,6 +1,6 @@
 # How to flash a new firmware on the Chameleon on a windows OS?
 
-NOTE: you should start with the [Getting-started walkthrough](Getting-started), for a more complete guide on the whole operation, including where to get firmware.
+**NOTE**: you should start with the [Getting-started walkthrough](Getting-started), for a more complete guide on the whole operation, including where to get firmware.
 
 _This guide assume you already set up the two different drivers (LUFA and ATXMEGA) in your OS._
 The purpose of this guide is to show how to flash your device using the tools needed. You should have gotten the all the original files from where you bought your device.  If you set up and compiled the firmware yourself you need to do some extra steps, in order to get the needed bin-files.  This is covered in [this page](Home#windows)
