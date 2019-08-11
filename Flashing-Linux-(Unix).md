@@ -15,7 +15,11 @@ We prefer the utility `dfu-programmer` in place of the suggested `avr-dude` from
 
 ## Configure UDEV to handle the USB devices
 
-Following from this [#64](https://github.com/emsec/ChameleonMini/issues/64) post on the RevG board issues forum, we need to configure the UDEV rules which most modern Linux boxes are going to be using to plug-and-play with these devices. Add the following lines to `/etc/udev/rules.d/98-ChameleonMini.rules` (or create the file if it does not already exist on your system): 
+Note: this might not be needed at all. It is not needed on a 2019 Kali Linux with root privileges.
+
+Following from this [#64](https://github.com/emsec/ChameleonMini/issues/64) post on the RevG board issues forum, it might be needed to configure UDEV rules to control plug-and-play devices mounting results for the Chameleon.
+
+Just copy/paste `Drivers/98-ChameleonMini.rules` from this repo in `/etc/udev/rules.d/`, or create the file as this in `/etc/udev/rules.d/98-ChameleonMini.rules`: 
 ```
 # Rule for ChameleonMini RFID Research tool (RevG)
 ATTRS{product}=="Chameleon-Mini", SUBSYSTEMS=="usb", ATTRS{idVendor}=="16d0", ATTRS{idProduct}=="04b2", GROUP="users", MODE="0666", SYMLINK+="chameleonG", ENV{ID_MM_DEVICE_IGNORE}="1"
@@ -26,14 +30,14 @@ ATTRS{product}=="Chameleon-Mini", SUBSYSTEMS=="usb", ATTRS{idVendor}=="03eb", AT
 # DFU mode (i.e., flashing the devices)
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="03eb", ATTRS{idProduct}=="2fde", GROUP="users", MODE="0666"
 ```
-You find the file with these [udev rules](https://github.com/iceman1001/ChameleonMini-rebooted/blob/master/Drivers/98-ChameleonMini.rules) here.
 
 Next, restart the UDEV service to make sure that these rules are getting parsed: 
 ```sh
 $ sudo service udev restart
 $ sudo udevadm control --reload
 ```
-Once you have this setup, plugging in the device over USB should create the DEV handler `/dev/chameleonE`. NOTE: I actually had trouble getting the RevE device recognized this way. To see what the device defaults are run 
+Once you have this setup, plugging in the device over USB should create the DEV handler `/dev/chameleonE`. 
+NOTE: I actually had trouble getting the RevE device recognized this way. To see what the device defaults are run 
 ```sh
 $ dmesg | tail | grep -i dev
 ```
