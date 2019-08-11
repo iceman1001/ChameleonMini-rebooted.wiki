@@ -1,6 +1,11 @@
-Flashing osx.
+# Flashing on OSX
 
-use avrdude to flash with avrispmkII
+## With software
+
+Just do exactly as told for [GNU/Linux](Flashing-Linux-(Unix)), except for the part where you install `dfu-programmer` if you will, as you might also rely on Homebrew:
+`brew install dfu-programmer`
+
+## With avrispmkII and avrdude
 
 ```
 # Set fuses (once)
