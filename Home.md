@@ -31,7 +31,7 @@ C/C++ Build → Tool Chain Editor: AVR-GCC Toolchain
 
 Maybe you need to check out C/C++ General → Paths and Symbols too:
 
-__ _AVR_DEVICE_NAME_ __ = atxmega32a4u
+`__AVR_DEVICE_NAME__ = atxmega32a4u`
 
 After all changes rebuild the index.
 
