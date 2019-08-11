@@ -7,6 +7,8 @@
 
 Note that all of the sections of this WIKI except for the first on UDEV-specific rules are applicable more generally to flashing the Chameleon bootloader on Unix systems. 
 
+The `dfu-programmer` tool, as well as some custom tools from this repo in `Software/Tools/' will be needed to flash the firmware.
+
 We prefer the utility `dfu-programmer` in place of the suggested `avr-dude` from the [RevG docs](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__getting_started.html) for a couple of reasons:
 * `dfu-programmer` is open source, freely available on GitHub and easy to compile
 * the repository which provides the necessary `flip2` support for `avr-dude` is not recently maintained nor compatible with recent versions of some GNU/Linux distros
@@ -46,16 +48,16 @@ Now you can continue on as in RevG post [#64](https://github.com/emsec/Chameleon
 
 ## Compiling `dfu-programmer` from source
 
-As numerous online forum posts indicate, if you have trouble flashing the Chameleon devices from within Linux, one thing to rule out is dependencies of the `dfu-programmer` utililty we will be using to do the chip programming. It's not too difficult to get this programmer compiled from its sources, so we will do just that below. Other under-documented (or at least under-acclaimed) utilities that might be useful to you include the following: `dfu-tool` and `dfu-util` (both can be installed by stock `apt-get install` commands on Debian variants). 
+This utility will be needed to do the chip programming. The latest version (0.7.2) is required and is not available as package on some distros. As so it must be compiled from its sources, so we will do just that below: 
 
-To compile `dfu-programmer` from source execute the following commands in your home directory: 
 ```sh
 $ git clone https://github.com/dfu-programmer/dfu-programmer.git
 $ cd dfu-programmer
 $ ./bootstrap.sh
 $ ./configure
 $ make all
-$ alias dfup="$HOME/dfu-programmer/src/dfu-programmer" 
+$ make install
+$ alias dfup="<PATH TO COMPILE DIRECTORY>/dfu_programmer" 
 ```
 
 ## Flashing the device
