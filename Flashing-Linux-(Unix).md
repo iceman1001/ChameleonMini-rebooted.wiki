@@ -1,13 +1,10 @@
-
-***
-
-### Flash Chameleon-Mini firmware on GNU/Linux
+# Flash Chameleon-Mini firmware on GNU/Linux with software
 
 ## Scope 
 
-Note that all of the sections of this WIKI except for the first on UDEV-specific rules are applicable more generally to flashing the Chameleon bootloader on Unix systems. 
+Note that all of the sections of this page, except for UDEV-specific rules in troubleshooting, are applicable more generally to flashing the Chameleon bootloader on Unix systems. 
 
-The `dfu-programmer` tool, as well as some custom tools from this repo in `Software/Tools/' will be needed to flash the firmware.
+The `dfu-programmer` tool, as well as some custom tools from this repo in `Software/Tools/` will be needed to flash the firmware.
 
 We prefer the utility `dfu-programmer` in place of the suggested `avr-dude` from the [RevG docs](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__getting_started.html) for a couple of reasons:
 * `dfu-programmer` is open source, freely available on GitHub and easy to compile
