@@ -1,11 +1,17 @@
 
 ***
 
-### How to flash a new firmware on the Chameleon on a linux-based OS? (Some Starting Points)
+### Flash Chameleon-Mini firmware on GNU/Linux
 
 ## Scope 
 
-Note that all of the sections of this WIKI except for the first on UDEV-specific rules are applicable more generally to flashing the Chameleon bootloader on Unix systems. We prefer the utility `dfu-programmer` in place of the suggested `avr-dude` from the [RevG docs](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__getting_started.html) for a couple of reasons. First it is open source, freely available on GitHub and easy to compile. Secondly, the repository which provides the necessary `flip2` support for `avr-dude` is not recently maintained nor compatible with recent versions of Ubuntu Linux. The `dfu-programmer` utility should suffice to get the bootloader code installed on both RevE (rebooted) and RevG devices. 
+Note that all of the sections of this WIKI except for the first on UDEV-specific rules are applicable more generally to flashing the Chameleon bootloader on Unix systems. 
+
+We prefer the utility `dfu-programmer` in place of the suggested `avr-dude` from the [RevG docs](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__getting_started.html) for a couple of reasons:
+* `dfu-programmer` is open source, freely available on GitHub and easy to compile
+* the repository which provides the necessary `flip2` support for `avr-dude` is not recently maintained nor compatible with recent versions of some GNU/Linux distros
+* the RevE rebooted has a custom bootloader that forces some crypto and scrambling operations to flash a new firmware, and at the time standard tools only will not suffice 
+* `dfu-programmer` utility works on both RevE rebooted and RevG devices. 
 
 ## Configure UDEV to handle the USB devices
 
