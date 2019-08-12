@@ -1,4 +1,4 @@
-### Chameleon mini RevE Rebooted
+### Chameleon-mini RevE Rebooted
 [Home](Home)  
 [Getting started](Getting-started)  
 [Basic usage](Getting-started#chameleon-mini-reve-rebooted-usage-101)  
