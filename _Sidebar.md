@@ -18,10 +18,11 @@
 #### Low-level development & Hardware
 [Program with AVRISP mkII](How-to-program-with-AVRISP-mkII)  
 [Reference fuses and lockbits](Reference-fuses-and-lockbits)
-[Reference SPI Flash](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Reference-SPI-Memory) 
+[Reference SPI Flash](Reference-SPI-Memory)
+[RevE Bootloader](Reference-RevE-Bootloader) 
 #### Rescue kit
 [No more light: back to stock](Getting-started#no-more-light-go-back-to-stock)  
-[Recovering from bootloader and code overlap](Recovering-from-bootloader-and-code-overlap)  
+[Bootloader and code overlap](Recovering-from-bootloader-and-code-overlap)  
 #### Resources
 [External documents](Documents)  
 ### Misc
