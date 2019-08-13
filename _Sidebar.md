@@ -18,7 +18,7 @@
 #### Low-level development & Hardware
 [Program with AVRISP mkII](How-to-program-with-AVRISP-mkII)  
 [Reference fuses and lockbits](Reference-fuses-and-lockbits)
-[Reference SPI Flash](Reference-SPI-Memory)
+[Reference SPI Flash](Reference-SPI-Memory) 
 [RevE Bootloader](Reference-RevE-Bootloader) 
 #### Rescue kit
 [No more light: back to stock](Getting-started#no-more-light-go-back-to-stock)  
