@@ -20,5 +20,5 @@ brew install srecord
 
 ## Build
 - Clone this repo: `git clone https://github.com/iceman1001/ChameleonMini-rebooted`
-- Go into: `Firmware/Chameleon-Mini/`
+- Go into: `Firmware/ChameleonMini/`
 - Just run `make` in here.

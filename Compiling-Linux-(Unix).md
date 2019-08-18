@@ -2,12 +2,12 @@
 
 Tested on Debian, Ubuntu and Kali.
 
-## Requirements 
+## Requirements
 
-* avr-libc 
-* binutils-avr 
-* gcc-avr 
-* avrdude 
+* avr-libc
+* binutils-avr
+* gcc-avr
+* avrdude
 * libusb-dev
 
 ```sh
@@ -18,12 +18,12 @@ sudo apt-get install avr-libc binutils-avr gcc-avr avrdude libusb-dev
 ```sh
 git clone https://github.com/iceman1001/ChameleonMini-rebooted.git
 cd ChameleonMini-rebooted
-cd Firmware/Chameleon-Mini
+cd Firmware/ChameleonMini
 make
 ```
 
 If everything compiles you will find two new files in the current directory:
-- Chameleon-Mini.eep
-- Chameleon-Mini.hex
+- ChameleonMini.eep
+- ChameleonMini.hex
 
 To flash and use, refer to Flashing section.

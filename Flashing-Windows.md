@@ -6,17 +6,17 @@ _This guide assume you already set up the two different drivers (LUFA and ATXMEG
 The purpose of this guide is to show how to flash your device using the tools needed. You should have gotten the all the original files from where you bought your device.  If you set up and compiled the firmware yourself you need to do some extra steps, in order to get the needed bin-files.  This is covered in [Getting-started walkthrough](Getting-started).
 
 ### Preparations
-You will need three files in the same folder in order to flash your ChameleonMini RevE Rebooted device. 
+You will need three files in the same folder in order to flash your ChameleonMini RevE Rebooted device.
 
 * BOOT_LOADER_EXE.exe
 * myfile.bin
 * myfilee.bin
 
-Note: in order to generate the myfile.bin and myfilee.bin files needed for BOOT_LOADER_EXE.exe from the Chameleon-Mini.hex and Chameleon-Mini.eep files accordingly, see [Getting-started walkthrough](Getting-started).
+Note: in order to generate the myfile.bin and myfilee.bin files needed for BOOT_LOADER_EXE.exe from the ChameleonMini.hex and ChameleonMini.eep files accordingly, see [Getting-started walkthrough](Getting-started).
 
 ### Process
 
-First get your device into bootloader mode.  Two ways, either use the GUI or you keep the **black button** pressed while plugging in the usb cable. 
+First get your device into bootloader mode.  Two ways, either use the GUI or you keep the **black button** pressed while plugging in the usb cable.
 
 In device manager, you will see the following.
 

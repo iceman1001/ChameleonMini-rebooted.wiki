@@ -4,7 +4,7 @@ Some directions for **ChameleonMini RevE Rebooted** beginners, so that they can 
 
 **Do Windows before anything else if your goal is to get RevE working fast**. It is the easiest way. On Linux and OSX, the GUI might not work depending on the firmware version you have, flashing may be a pain, and tempted to build firmwares or play with serial terminal, you might burn too much time on some traditional compilation and environment issues. This is for **Windows 10**, but might work on 7 and 8. Working on a Windows VM is possible.
 
-Your can simply test and use (A and B), or learn the basics (1 to 5) by just reading the whole page: 
+Your can simply test and use (A and B), or learn the basics (1 to 5) by just reading the whole page:
  * Step 1 or A : [Plug & play start check with GUI](#plug--play-start-check-with-gui)
  * Step 2 : [Get or compile a firmware](#get-or-compile-a-firmware)
  * Step 3 : [Get ready to flash: "bootloader" mode](#get-ready-to-flash-bootloader-mode)
@@ -28,12 +28,12 @@ From now on, you can learn how to flash a firmware in next steps, or [jump strai
 
 ## Get or compile a firmware
 
-**Get existing firmware**, or build a new one from this repo sources: 
- * Existing one: 
+**Get existing firmware**, or build a new one from this repo sources:
+ * Existing one:
    * [original manufacturer one](https://github.com/iceman1001/ChameleonMini-rebooted/files/1573135/bootloader-files.zip) (the one probably built-in when you purchase)
    * a [latest manufacturer compiled one](https://lab401.com/products/chameleon-mini/firmware/latest.zip) (could be newer)
    * files `.eep`and `.hex` (just as if you compiled it yourself), from the [Releases](https://github.com/iceman1001/ChameleonMini-rebooted/releases) page of this repo
- * Build your one from this repo: 
+ * Build your one from this repo:
    * I do not advise to compile a firmware for a quick startup. If you want to however, carefully read the associated Wiki pages
    * ff you choose to compile anyway, and succeeded to do so, just get the `.hex` and `.eep` files built by successful compilation and consider it firmware
 
@@ -41,13 +41,13 @@ From now on, you can learn how to flash a firmware in next steps, or [jump strai
 
 The RevE need to be put in so called "bootloader" mode, so that we can set internal program.
 
-**Put your RevE in boot loader mode**, directly from the GUI ("Settings" tab, then "Upgrade" button). Your RevE should be connected back as a new unknown USB device, and LED should stop lighting. Close the GUI. 
+**Put your RevE in boot loader mode**, directly from the GUI ("Settings" tab, then "Upgrade" button). Your RevE should be connected back as a new unknown USB device, and LED should stop lighting. Close the GUI.
 
 If need be, you can also put in bootloader mode by unplugging USB, pressing the black button, and plugging the USB while still pressing the button (the "black button" way).
 
 **Setup the Atmel DFU drivers** for your "bootloader" mode plugged RevE, so that device is correctly recognized and can be flashed. To do so in Windows:
  * get the ["Drivers" files from this repo](https://github.com/iceman1001/ChameleonMini-rebooted/tree/master/Drivers). The better choice would be to get all files from this repo by choosing "Clone or Download", and then "Download ZIP", on the [main repo page](https://github.com/iceman1001/ChameleonMini-rebooted))
- * in Windows, open "Devices manager". Open Windows start menu and type "Devices manager", or right click on computer icon in desktop, select "Properties", then "Device manager" in the left pane 
+ * in Windows, open "Devices manager". Open Windows start menu and type "Devices manager", or right click on computer icon in desktop, select "Properties", then "Device manager" in the left pane
  * right click on unknown USB device within "Devices manager" devices tress, and choose "Update driver". Then points the driver setup assistant to the "Drivers" directory you downloader from this repo, and DFU driver will be setup. You can also right-click the ".inf" file in Drivers / DFU Driver, then select "Install", but the "Devices manager" graphical way will give you immediate and visual results on driver setup success
  * you should then see your previously unknown USB device marked as Atmel USB Devices / ATxmega32A4U on the "Devices manager" devices tree
 
@@ -63,17 +63,17 @@ If need be, you can also put in bootloader mode by unplugging USB, pressing the 
  * for a compiled (or not prepared) firmware: put the `.hex` and `.eep` files you got from compiling in previous step in the same folder, and fire `flash.bat` up
  * if `BOOT_LOADER_EXE.exe` or `flash.bat` does not start/work at all, remove (or rename) any `libusb0.dll` file from your `BOOT_LOADER_EXE.exe` directory.
 
-A successful firmware flash will show this:  
+A successful firmware flash will show this:
 ```
-old_driver_bootloader 
-Erasing flash...  Success 
-Checking memory from 0x0 to 0x6FFF...  Empty. 
-0%                            100%  Programming 0x20 bytes... 
-[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success 
-0%                            100%  Reading 0x400 bytes... 
-0%                            100%  Programming 0x5B00 bytes... 
-[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success 
-0%                            100%  Reading 0x7000 bytes... 
+old_driver_bootloader
+Erasing flash...  Success
+Checking memory from 0x0 to 0x6FFF...  Empty.
+0%                            100%  Programming 0x20 bytes...
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
+0%                            100%  Reading 0x400 bytes...
+0%                            100%  Programming 0x5B00 bytes...
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>]  Success
+0%                            100%  Reading 0x7000 bytes...
 load_success!
 ```
 
@@ -90,17 +90,17 @@ For now, RevE **can only help getting a first auth key from a dialogue with a re
 RevE can be used "stand-alone", while not plugged, if you put a CR2032 button battery in it. You have to open the device (with help of a plastic card or plectrum, but no metallic tool, to avoid damage).
 
 ### Buttons
-RevE has 1 usage button (the black one), with a "short press" (referred as BUTTON in commands and GUI), "long press" (BUTTON_LONG), and "long press while plugging USB" usage ([bootloader](#get-ready-to-flash-bootloader-mode) mode). 
+RevE has 1 usage button (the black one), with a "short press" (referred as BUTTON in commands and GUI), "long press" (BUTTON_LONG), and "long press while plugging USB" usage ([bootloader](#get-ready-to-flash-bootloader-mode) mode).
 
 The red button is used to power-on the device when used stand-alone on battery, and not self-powered by a RFID reader. You have to keep the red button pressed to use the black one when using RevE stand-alone on battery.
 
 ### Dialogue with RevE
-Once set and plugged, a RevE is seen as a USB modem, and can be talked with using a "serial" terminal, with AT compliant commands, or with a [GUI](Tools-and-utilities), like the one you got from the [first step](#plug--play-start-check-with-gui). 
+Once set and plugged, a RevE is seen as a USB modem, and can be talked with using a "serial" terminal, with AT compliant commands, or with a [GUI](Tools-and-utilities), like the one you got from the [first step](#plug--play-start-check-with-gui).
 
 Some GUI also have a terminal functionality, in case you want to [play with commands](Terminal-Commands) instead of clicking, or use commands that are not yet implemented in GUI. Just note that for some original/old firmwares, you must add `MY` suffix at the end of each command. (i.e. commands names all end with "MY"). If you compiled the firmware by yourself from this repo recently, you should not have the "MY" suffix.
 
 ### Slots and configuration
-RevE has 8 cards "slots" you can use to simulate cards/UIDs and: 
+RevE has 8 cards "slots" you can use to simulate cards/UIDs and:
  * each slot can be setup with its [own configuration](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Configurations) (reader sniff, card copy emulation, or UID player), called "Mode" in GUI, and "CONFIG" in command line. You have to select the slots you want to set in the GUI by ticking the slot check, tuning settings, then clicking "Apply" first
  * you can simulate/upload **4K dumps** on the **1st slot ONLY** (slot n° 0 in Terminal), because of memory limitations for now
  * to simulate a card, you have to "Upload Dump" on current "active" slot, that you can choose with "Set Active" on GUI
@@ -120,7 +120,7 @@ The "Dump Management" GUI tab is useful to open cards dumps and change them if n
 
 ## No more light: go back to stock
 
-If you played too much with firmware flashing tools, end up with a bricked non lighting RevE, that is not even recognized as ATxmega32a4U on Windows devices tree in [bootloader mode](#get-ready-to-flash-bootloader-mode), and get such a message while [flashing following this guide](#flash-your-firmware): 
+If you played too much with firmware flashing tools, end up with a bricked non lighting RevE, that is not even recognized as ATxmega32a4U on Windows devices tree in [bootloader mode](#get-ready-to-flash-bootloader-mode), and get such a message while [flashing following this guide](#flash-your-firmware):
 ```
 old_driver_bootloader
 dfu-old-driver: no device present.
@@ -129,8 +129,8 @@ Then you may have "soft-bricked" your device. Do not panic and go back to stock 
  * go back to Windows
  * get the `.hex` files from [Firmware / Orignal-Compiled directory in this repo](https://github.com/iceman1001/ChameleonMini-rebooted/tree/master/Firmware/Original-Compiled)
  * rename:
-   * `ChameleonMiniRDV2.0_ATxmega32A4U.hex` as `Chameleon-Mini.eep`
-   * `ITS_A_CARD.hex` as `Chameleon-Mini.hex`
+   * `ChameleonMiniRDV2.0_ATxmega32A4U.hex` as `ChameleonMini.eep`
+   * `ITS_A_CARD.hex` as `ChameleonMini.hex`
  * go in [bootloader mode](#get-ready-to-flash-bootloader-mode) the "black button" way
  * flash the `.hex` and `.eep` files [as described in this page](#flash-your-firmware) (and **NOT another way**!), just like if it was a firmware you compiled, with `flash.bat`
 

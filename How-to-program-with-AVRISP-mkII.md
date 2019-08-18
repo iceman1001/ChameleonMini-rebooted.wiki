@@ -4,14 +4,14 @@ See also [Recovering-from-bootloader-and-code-overlap](https://github.com/iceman
 
 You will need:
 
-* A bricked or non functioning Chameleon-mini, otherwise use the regular flashing tools
+* A bricked or non functioning ChameleonMini, otherwise use the regular flashing tools
 * A copy a firmware *with bootloader included*, or else you will flash only the program and not the bootloader
 * A AVRISP mkII or clone
 * Some cables if you don't buy the [Adaptor on Rfxsecure](https://www.rfxsecure.com/product/universal-flashing-adaptor-for-proxmark3-all-chameleonmini/)
 
 ## AVRISP mkII - Chameleon Pin layout
 
-Here is the overall pin you need to connect together. The pins are written in little characters on the back of the Chameleon-mini.
+Here is the overall pin you need to connect together. The pins are written in little characters on the back of the ChameleonMini.
 
 |AVR | Chameleon |
 |----|-----------|
@@ -38,5 +38,5 @@ You should have the following
 Flash a full hex file or `ITS_A_CARD.hex` and your Chameleon will work again!
 You can create a full hex file with the following:
 ```
-srec_cat.exe RevE-atxmega32a4u_104_modified.hex -intel Chameleon-Mini.hex -intel -o Full.hex -intel
+srec_cat.exe RevE-atxmega32a4u_104_modified.hex -intel ChameleonMini.hex -intel -o Full.hex -intel
 ```
