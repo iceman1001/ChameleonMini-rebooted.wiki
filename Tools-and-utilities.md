@@ -16,7 +16,7 @@ _designed in GO in order to run on several OS's , use with RevE Rebooted_
 * see [Windows - ChameleonMini-RevG GUI](https://gitlab.com/Gtpy/ChameleonMini-RevG_GUI)
 _a spin-off which aims to give support to RevG / RevE rebooted_
 
-* see [android - Chameleon Mini Live Debugger](https://github.com/maxieds/ChameleonMiniLiveDebugger)
+* see [android - ChameleonMini Live Debugger](https://github.com/maxieds/ChameleonMiniLiveDebugger)
 _designed for use with RevG boards but supports the core functionality of the RevE boards_
 
 Finally and as a last resort
