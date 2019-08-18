@@ -34,30 +34,3 @@ Maybe you need to check out C/C++ General → Paths and Symbols too:
 `__AVR_DEVICE_NAME__ = atxmega32a4u`
 
 After all changes rebuild the index.
-
-
-
-
-### Mac OSX
-
-**Requirements:**
-* xcode
-* homebrew
-* avr-gcc
-* avr-binutils
-
-**Install packages:**
-
-```sh
-xcode-select --install
-brew tap osx-cross/avr
-brew install avr-gcc avr-binutils avrdude
-```
-
-Not needed yet, but maybe in the future, for creating the bootloader:
-```sh
-brew install srecord
-```
-
-**Compile:**
-Just run ```make```  in the firmware folder, `Firmware/Chameleon-Mini/`
