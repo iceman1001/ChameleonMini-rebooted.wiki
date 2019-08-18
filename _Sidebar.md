@@ -6,7 +6,7 @@
 [Linux](Home#linux)  
 [OSX](Home#mac-osx)  
 #### Flashing
-[Windows](Flashing---windows)  
+[Windows](Flashing-Windows)  
 [Linux](Flashing-Linux-(Unix))  
 [OSX](Flashing-OSX)  
 #### Clients and GUI
