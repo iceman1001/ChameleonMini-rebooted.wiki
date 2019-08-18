@@ -29,7 +29,7 @@ The current firmware supports the following commands:
 * **[DETECTION](#detection)**
 * **[SPI_FLASHINFO](#flashinfo)**
 
-NOTE: _Original (`Chameleon-new-1.0`) and/or older firmwares commands all end with `MY`suffix. If these doesn't work, try adding `MY' at the end of them all._
+NOTE: _Original (`Chameleon-new-1.0`) and/or older firmwares commands all end with `MY`suffix. If these doesn't work, try adding `MY` at the end of them all._
 
 ### Command return codes
 
