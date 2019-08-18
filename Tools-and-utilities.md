@@ -3,11 +3,11 @@
 There are several solid options for using the RevE device after configuring and flashing the firmware using the steps above. These include the following options for transferring the [terminal commands](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Terminal-Commands) to the device: 
 
 ## iceman notes
-The Chameleon Mini RevE Rebooted can be use with a terminal or GUI. Since the use of terminal is very tedious and counterproductive, I strongly suggest using a GUI. You'll thank me later for it.
+The ChameleonMini RevE Rebooted can be use with a terminal or GUI. Since the use of terminal is very tedious and counterproductive, I strongly suggest using a GUI. You'll thank me later for it.
 
 
 ## Use GUI application to communicate with the device
-* see [Windows - Chameleon Mini Rebooted GUI](https://github.com/iceman1001/ChameleonMini-rebootedGUI)
+* see [Windows - ChameleonMini rebootedGUI](https://github.com/iceman1001/ChameleonMini-rebootedGUI)
 _designed for RevE Rebooted, recently also RevG. It give you complete support for it_
 
 * see [Multi OS - chamgo.qt](https://github.com/WolfgangMau/chamgo-qt) 
