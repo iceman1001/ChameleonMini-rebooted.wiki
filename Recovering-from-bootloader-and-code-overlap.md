@@ -28,7 +28,7 @@ Webshop: [Adaptor on Rfxsecure](https://www.rfxsecure.com/product/universal-flas
 Apparently the ITS_A_CARD.hex firmware file should be flashed to the device,  and afterwards the device should be in bootloader mode. Where you should run the normal flash.bat file...  
 
 ## Fuses 
-The fuses should be set this way due to the fact the Rebooted version lacks the power switch present in the original chameleon mini. Using these fuse settings, battery power is automatically detected while, if not used, the device wouldn't start due to too low voltage (< 2.2V) or flash memory read and write operations wouldn't be stable, leading to memory corruptions.
+The fuses should be set this way due to the fact the Rebooted version lacks the power switch present in the original ChameleonMini. Using these fuse settings, battery power is automatically detected while, if not used, the device wouldn't start due to too low voltage (< 2.2V) or flash memory read and write operations wouldn't be stable, leading to memory corruptions.
 
 ![](https://camo.githubusercontent.com/630c4ac0a3028e9629ddfbe84b0faf49d1060e70/687474703a2f2f7777772e6963656465762e73652f6368616d656c656f6e5f6d696e695f726576452f61746d656c5f66757365732e706e67)
 
