@@ -5,6 +5,7 @@
 [Windows](Compiling-Windows)  
 [Linux](Compiling-Linux-(Unix))  
 [OSX](Compiling-OSX)  
+[Development Environment](Full-dev-env)  
 #### Flashing
 [Windows](Flashing-Windows)  
 [Linux](Flashing-Linux-(Unix))  
