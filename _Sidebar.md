@@ -2,9 +2,9 @@
 [Getting started](Getting-started)  
 [Basic usage](Getting-started#chameleon-mini-reve-rebooted-usage-101)  
 #### Compiling
-[Windows](Home#windows)  
-[Linux](Home#linux)  
-[OSX](Home#mac-osx)  
+[Windows](Compiling-Windows)  
+[Linux](Compiling-Linux-(Unix))  
+[OSX](Compiling-OSX)  
 #### Flashing
 [Windows](Flashing-Windows)  
 [Linux](Flashing-Linux-(Unix))  
