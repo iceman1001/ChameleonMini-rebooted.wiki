@@ -1,6 +1,7 @@
 [Home](Home)  
 [Getting started](Getting-started)  
 [Basic usage](Getting-started#chameleon-mini-reve-rebooted-usage-101)  
+[Supported cards/config](Configurations)
 #### Compiling
 [Windows](Compiling-Windows)  
 [Linux](Compiling-Linux-(Unix))  
