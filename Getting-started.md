@@ -58,7 +58,7 @@ If need be, you can also put in bootloader mode by unplugging USB, pressing the 
 **Setup Windows C++ Redistributable for Visual Studio 2013** (VC 12.0). These will be needed for the flasher utility to work in Windows. If you use a 64bits Windows, you ALSO have to setup the x86 ones (the flash utility does not start if you do not have the x86 VC 12.0 redistributable on a 64bits system). Both (x64 and x86) can be downloaded [from Microsoft here](https://support.microsoft.com/en-us/help/3179560).
 
 **Flash your firmware** with `BOOT_LOADER_EXE.exe` if you have 2 `.bin` files, or `flash.bat` if you have 1 `.hex` and 1 `.eep` file (you need both):
- * you will find these tools [from this repo](https://github.com/iceman1001/ChameleonMini-rebooted/tree/master/Software/Original-Windows) (Software / Original-Windows)
+ * you will find required tools [from this repo](https://github.com/iceman1001/ChameleonMini-rebooted/tree/master/Software/Flashing-Windows) (Software / Flashing-Windows)
  * for a downloaded and prepared firmware: put the `myfile.bin` and `myfilee.bin` files (that you downloaded in ZIP files during [previous step](#get-or-compile-a-firmware) in the same folder than `BOOT_LOADER_EXE.exe`, and double click the `BOOT_LOADER_EXE.exe`
  * for a compiled (or not prepared) firmware: put the `.hex` and `.eep` files you got from compiling in previous step in the same folder, and fire `flash.bat` up
  * if `BOOT_LOADER_EXE.exe` or `flash.bat` does not start/work at all, remove (or rename) any `libusb0.dll` file from your `BOOT_LOADER_EXE.exe` directory.
