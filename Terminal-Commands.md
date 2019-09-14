@@ -24,10 +24,11 @@ The current firmware supports the following commands:
 * **[BUTTON](#button)**
 * **[SETTING](#setting)**
 * **[CLEAR](#clear)**
+* **[CLEARALL](#clearall)**
 * **[HELP](#help)**
 * **[RSSI](#rssi)**
 * **[DETECTION](#detection)**
-* **[SPI_FLASHINFO](#flashinfo)**
+* **[MEMORYINFO](#memoryinfo)**
 
 NOTE: _Original (`Chameleon-new-1.0`) and/or older firmwares commands all end with `MY`suffix. If these doesn't work, try adding `MY` at the end of them all._
 
@@ -249,9 +250,19 @@ CLEAR<a id="clear"></a>
 ----
 ^[Top](#top)
 
-Clears the content of the current slot.<br/>
+Clears the content of the current slot and reset its configuration to default.<br/>
 
 **Syntax:** `clear`\<ENTER\><br>
+*100:OK<br>*
+
+
+CLEARALL<a id="clearall"></a>
+----
+^[Top](#top)
+
+Clears the content of all slots and memories (SPI Flash, EEPROM) at once, and reset slots to their default configuration.<br/>
+
+**Syntax:** `clearall`\<ENTER\><br>
 *100:OK<br>*
 
 
@@ -285,20 +296,24 @@ Performs the MF Classic Key attack to a reader.
 **Syntax:** `detection?`\<ENTER\><br>
 *100:OK<br>*
 
-SPI_FLASHINFO<a id="flashinfo"></a>
+MEMORYINFO<a id="memoryinfo"></a>
 ----
 ^[Top](#top)
 
-Returns information about the embedded flash memory.
+Returns information about the embedded memory (SPI Flash and EEPROM), and available byte size per slot/setting, for debug purposes.<br />
+This command is not available by default. The `#SETTINGS    += -DCONFIG_DEBUG_MEMORYINFO_COMMAND` line must be uncommented in `Makefile` for it to be.
 
-**Syntax:** `spi_flashinfo`\<ENTER\><br>
-*101:OK WITH TEXT<br/>
-Manufacturer ID: 1fh<br/>
-Family code: 1<br/>
-Density code: 5<br/>
-MLC Code: 0<br/>
-Product version: 0<br/>
-Flash memory size: 8-Mbit (1024-KByte)<br/>*
+**Syntax:** `memoryinfo`\<ENTER\><br />
+```
+101:OK WITH TEXT<br/>
+SPI Flash:<br/>
+- Bytes Per Setting: 131072<br/>
+- MDID Bytes: 1F250000<br/>
+- Memory size: 8 Mbits (1024 KBytes)<br/>
+EEPROM:<br/>
+- Bytes Per Setting: 128<br/>
+- Memory size: 1024 Bytes<br/>
+```
 
 
 <br/><br/>
