@@ -1,6 +1,6 @@
 # ChameleonMini RevE Rebooted Hardware Summary
 
-The core micro controller is a 8-Bit Atmel [`ATxmega32A4U`](https://www.microchip.com/wwwproducts/en/ATxmega32A4U), while the SPI flash memory seems to be Adesto [`AT45DB0x1E`](Reference-SPI-Memory) family.
+The core micro controller is a 8-Bit Atmel [`ATxmega32A4U`](https://www.microchip.com/wwwproducts/en/ATxmega32A4U), while the SPI flash memory seems to be Adesto [`AT45DB0x1D`](Reference-SPI-Memory) family.
 
 You can find schematics of ChameleonMini RevE Rebooted wiring in this repo, at `/Schematics` folder.
 
