@@ -24,7 +24,7 @@
 [RevE Bootloader](Reference-RevE-Bootloader) 
 #### Rescue kit
 [No more light: back to stock](Getting-started#no-more-light-go-back-to-stock)  
-[Bootloader and code overlap](Recovering-from-bootloader-and-code-overlap)  
+[Program with AVRISP mkII](How-to-program-with-AVRISP-mkII)  
 #### Resources
 [External documents](Documents)  
 ### Misc
