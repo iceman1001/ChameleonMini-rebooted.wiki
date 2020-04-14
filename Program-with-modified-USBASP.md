@@ -40,6 +40,4 @@ Then you may have "soft-bricked" your device. Do not panic and go back to stock 
 avrdude -c usbasp -p x32a4u flash:w:ChameleonMiniRDV2.0_ATxmega32A4U.hex
 ```
 
-Now your RevE should be blinking again (but may not be functioning normally yet). You can proceed to flash it again with a sane functioning firmware [like told in this page](#get-or-compile-a-firmware).
-
-If this still does not work, you may have killed it by doing not as told in this page at all... You will still be able to flash it using [specific programming adapter](How-to-program-with-AVRISP-mkII), then running these steps again.
+Now your RevE should be blinking again and you can proceed to flash it again with a sane functioning firmware [like told in this page](#get-or-compile-a-firmware).
