@@ -21,6 +21,7 @@ The current firmware supports the following commands:
 * **[UPGRADE](#upgrade)**
 * **[MEMSIZE](#memsize)**
 * **[UIDSIZE](#uidsize)**
+* **[UIDMODE](#uidmode)**
 * **[BUTTON](#button)**
 * **[SETTING](#setting)**
 * **[CLEAR](#clear)**
@@ -208,6 +209,21 @@ Returns the UID size of the currently selected card type in Byte.<br>
 **Syntax:** `uidsize?`<br>
 *101:OK WITH TEXT<br>
 4<br>*
+
+
+UIDMODE<a id="uidmode"></a>
+----
+^[Top](#top)
+
+Returns 1 if auth like a magic card, 0 as normal. effective to type Mifare classic and Ntag21x.<br>
+
+**Syntax:** `uidmode?`<br>
+UIDMODE=0<br>
+*101:OK WITH TEXT<br>
+
+Sets the PWD command act mode.<br>
+**Syntax:** `uidmode=1`<br>
+*101:OK WITH TEXT<br>
 
 
 BUTTON<a id="button"></a>
