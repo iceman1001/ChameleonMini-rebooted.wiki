@@ -225,6 +225,9 @@ Sets the PWD command act mode.<br>
 **Syntax:** `uidmode=1`<br>
 *101:OK WITH TEXT<br>
 
+For Ntag21x card, there is a PWD command for auth the read access, and it will compare the password saved on<br>
+specified page, which returned 0x8080 for success.For magic mode, just return the code 0x8080 forcely for bypass
+
 
 BUTTON<a id="button"></a>
 ----
